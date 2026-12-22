@@ -1,0 +1,946 @@
+[
+  {
+    "id": "HP101",
+    "saga": "HP",
+    "grupo": "P1 · La Piedra Filosofal",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja Snitch y barcas del Lago Negro",
+    "orden_md": "ordenes/HP101.md",
+    "archivo_destino": "descargas/HP101.png",
+    "referencias": [
+      "referencias/hp_portada.png",
+      "hechos/HP301.png",
+      "referencias/cr_luna_franja.png"
+    ]
+  },
+  {
+    "id": "HP102",
+    "saga": "HP",
+    "grupo": "P1 · La Piedra Filosofal",
+    "nivel": "N2",
+    "prioridad": "✅ YA HECHO",
+    "estado": "hecho",
+    "titulo": "Asimétrico cartas selladas, gafas, llave alada y Snitch",
+    "orden_md": "ordenes/HP102.md",
+    "archivo_destino": "hechos/HP102.png",
+    "referencias": [
+      "referencias/hp_portada.png",
+      "referencias/cr_manzana_asimetrico.png"
+    ]
+  },
+  {
+    "id": "HP103",
+    "saga": "HP",
+    "grupo": "P1 · La Piedra Filosofal",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Callejón Diagon y Expreso de Hogwarts",
+    "orden_md": "ordenes/HP103.md",
+    "archivo_destino": "descargas/HP103.png",
+    "referencias": [
+      "referencias/hp_portada.png",
+      "referencias/hp_principales_01.png",
+      "referencias/hp_principales_02.png",
+      "referencias/cr_volterra_perimetral.png"
+    ]
+  },
+  {
+    "id": "HP104",
+    "saga": "HP",
+    "grupo": "P1 · La Piedra Filosofal",
+    "nivel": "N3",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Perimetral Gran Comedor, Espejo de Oesed y ajedrez mágico",
+    "orden_md": "ordenes/HP104.md",
+    "archivo_destino": "descargas/HP104.png",
+    "referencias": [
+      "referencias/hp_principales_01.png",
+      "referencias/hp_objetos_05.png",
+      "referencias/cr_volterra_perimetral.png"
+    ]
+  },
+  {
+    "id": "HP105",
+    "saga": "HP",
+    "grupo": "P1 · La Piedra Filosofal",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Gran Comedor, velas flotantes y Sombrero Seleccionador",
+    "orden_md": "ordenes/HP105.md",
+    "archivo_destino": "descargas/HP105.png",
+    "referencias": [
+      "referencias/hp_principales_01.png",
+      "referencias/hp_portada.png",
+      "hechos/HP305.png"
+    ]
+  },
+  {
+    "id": "HP201",
+    "saga": "HP",
+    "grupo": "P2 · La Cámara Secreta",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja pluma de fénix y Ford Anglia volador",
+    "orden_md": "ordenes/HP201.md",
+    "archivo_destino": "descargas/HP201.png",
+    "referencias": [
+      "referencias/hp_portada.png",
+      "hechos/HP301.png"
+    ]
+  },
+  {
+    "id": "HP202",
+    "saga": "HP",
+    "grupo": "P2 · La Cámara Secreta",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico diario con colmillo y La Madriguera",
+    "orden_md": "ordenes/HP202.md",
+    "archivo_destino": "descargas/HP202.png",
+    "referencias": [
+      "referencias/hp_objetos_04.png",
+      "hechos/HP102.png"
+    ]
+  },
+  {
+    "id": "HP203",
+    "saga": "HP",
+    "grupo": "P2 · La Cámara Secreta",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral columnas de serpientes de la Cámara Secreta",
+    "orden_md": "ordenes/HP203.md",
+    "archivo_destino": "descargas/HP203.png",
+    "referencias": [
+      "referencias/hp_principales_02.png",
+      "referencias/hp_objetos_05.png",
+      "referencias/cr_volterra_perimetral.png"
+    ]
+  },
+  {
+    "id": "HP205",
+    "saga": "HP",
+    "grupo": "P2 · La Cámara Secreta",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Fawkes el fénix alzando el vuelo en la Cámara",
+    "orden_md": "ordenes/HP205.md",
+    "archivo_destino": "descargas/HP205.png",
+    "referencias": [
+      "referencias/hp_principales_02.png",
+      "referencias/hp_objetos_05.png",
+      "hechos/HP305.png"
+    ]
+  },
+  {
+    "id": "HP301",
+    "saga": "HP",
+    "grupo": "P3 · El Prisionero de Azkaban",
+    "nivel": "N1",
+    "prioridad": "✅ YA HECHO",
+    "estado": "hecho",
+    "titulo": "Franja Giratiempo, huellas del Mapa y pluma de hipogrifo",
+    "orden_md": "ordenes/HP301.md",
+    "archivo_destino": "hechos/HP301.png",
+    "referencias": [
+      "referencias/hp_bosque.png",
+      "referencias/cr_luna_franja.png"
+    ]
+  },
+  {
+    "id": "HP303",
+    "saga": "HP",
+    "grupo": "P3 · El Prisionero de Azkaban",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Hogsmeade nevado, Casa de los Gritos y Buckbeak",
+    "orden_md": "ordenes/HP303.md",
+    "archivo_destino": "descargas/HP303.png",
+    "referencias": [
+      "referencias/hp_portada.png",
+      "referencias/hp_bosque.png",
+      "referencias/cr_volterra_perimetral.png"
+    ]
+  },
+  {
+    "id": "HP305",
+    "saga": "HP",
+    "grupo": "P3 · El Prisionero de Azkaban",
+    "nivel": "N4",
+    "prioridad": "✅ YA HECHO",
+    "estado": "hecho",
+    "titulo": "Colorear · El ciervo Patronus en el Lago Negro",
+    "orden_md": "ordenes/HP305.md",
+    "archivo_destino": "hechos/HP305.png",
+    "referencias": [
+      "referencias/hp_portada.png",
+      "referencias/dr_colorear_ref.png"
+    ]
+  },
+  {
+    "id": "HP401",
+    "saga": "HP",
+    "grupo": "P4 · El Cáliz de Fuego",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja huevo dorado y setos del laberinto",
+    "orden_md": "ordenes/HP401.md",
+    "archivo_destino": "descargas/HP401.png",
+    "referencias": [
+      "referencias/hp_objetos_03.png",
+      "hechos/HP301.png"
+    ]
+  },
+  {
+    "id": "HP402",
+    "saga": "HP",
+    "grupo": "P4 · El Cáliz de Fuego",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico Cáliz de Fuego y cristales del Baile de Navidad",
+    "orden_md": "ordenes/HP402.md",
+    "archivo_destino": "descargas/HP402.png",
+    "referencias": [
+      "referencias/hp_objetos_03.png",
+      "hechos/HP102.png"
+    ]
+  },
+  {
+    "id": "HP403",
+    "saga": "HP",
+    "grupo": "P4 · El Cáliz de Fuego",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Cáliz, laberinto y un único Colacuerno Húngaro",
+    "orden_md": "ordenes/HP403.md",
+    "archivo_destino": "descargas/HP403.png",
+    "referencias": [
+      "referencias/hp_portada.png",
+      "referencias/hp_objetos_03.png",
+      "referencias/cr_volterra_perimetral.png"
+    ]
+  },
+  {
+    "id": "HP405",
+    "saga": "HP",
+    "grupo": "P4 · El Cáliz de Fuego",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Colacuerno Húngaro sobre las torres de Hogwarts",
+    "orden_md": "ordenes/HP405.md",
+    "archivo_destino": "descargas/HP405.png",
+    "referencias": [
+      "referencias/hp_portada.png",
+      "hechos/HP305.png"
+    ]
+  },
+  {
+    "id": "HP501",
+    "saga": "HP",
+    "grupo": "P5 · La Orden del Fénix",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja esfera de profecía y varitas del ED",
+    "orden_md": "ordenes/HP501.md",
+    "archivo_destino": "descargas/HP501.png",
+    "referencias": [
+      "referencias/hp_principales_02.png",
+      "hechos/HP301.png"
+    ]
+  },
+  {
+    "id": "HP502",
+    "saga": "HP",
+    "grupo": "P5 · La Orden del Fénix",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico farola de Grimmauld Place y pluma ornamental",
+    "orden_md": "ordenes/HP502.md",
+    "archivo_destino": "descargas/HP502.png",
+    "referencias": [
+      "referencias/hp_objetos_03.png",
+      "hechos/HP102.png"
+    ]
+  },
+  {
+    "id": "HP503",
+    "saga": "HP",
+    "grupo": "P5 · La Orden del Fénix",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Atrio del Ministerio y siluetas de Thestrals",
+    "orden_md": "ordenes/HP503.md",
+    "archivo_destino": "descargas/HP503.png",
+    "referencias": [
+      "referencias/hp_principales_02.png",
+      "referencias/cr_volterra_perimetral.png"
+    ]
+  },
+  {
+    "id": "HP505",
+    "saga": "HP",
+    "grupo": "P5 · La Orden del Fénix",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Los Thestrals volando hacia el cielo estrellado",
+    "orden_md": "ordenes/HP505.md",
+    "archivo_destino": "descargas/HP505.png",
+    "referencias": [
+      "referencias/hp_bosque.png",
+      "hechos/HP305.png"
+    ]
+  },
+  {
+    "id": "HP601",
+    "saga": "HP",
+    "grupo": "P6 · El Misterio del Príncipe",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja Felix Felicis y espirales del Pensadero",
+    "orden_md": "ordenes/HP601.md",
+    "archivo_destino": "descargas/HP601.png",
+    "referencias": [
+      "referencias/hp_pociones.png",
+      "referencias/hp_objetos_03.png",
+      "hechos/HP301.png"
+    ]
+  },
+  {
+    "id": "HP603",
+    "saga": "HP",
+    "grupo": "P6 · El Misterio del Príncipe",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Torre de Astronomía y barca en la cueva marina",
+    "orden_md": "ordenes/HP603.md",
+    "archivo_destino": "descargas/HP603.png",
+    "referencias": [
+      "referencias/hp_portada.png",
+      "referencias/hp_objetos_04.png",
+      "referencias/cr_volterra_perimetral.png"
+    ]
+  },
+  {
+    "id": "HP605",
+    "saga": "HP",
+    "grupo": "P6 · El Misterio del Príncipe",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · El Pensadero y los recuerdos luminosos",
+    "orden_md": "ordenes/HP605.md",
+    "archivo_destino": "descargas/HP605.png",
+    "referencias": [
+      "referencias/hp_objetos_03.png",
+      "hechos/HP305.png"
+    ]
+  },
+  {
+    "id": "HP701",
+    "saga": "HP",
+    "grupo": "P7 · Reliquias · Parte 1",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja símbolo de las Reliquias y tienda de campaña en el bosque",
+    "orden_md": "ordenes/HP701.md",
+    "archivo_destino": "descargas/HP701.png",
+    "referencias": [
+      "referencias/hp_bosque.png",
+      "hechos/HP301.png"
+    ]
+  },
+  {
+    "id": "HP702",
+    "saga": "HP",
+    "grupo": "P7 · Reliquias · Parte 1",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico Guardapelo de Slytherin, Desiluminador y nieve del Valle de Godric",
+    "orden_md": "ordenes/HP702.md",
+    "archivo_destino": "descargas/HP702.png",
+    "referencias": [
+      "referencias/hp_objetos_04.png",
+      "hechos/HP102.png"
+    ]
+  },
+  {
+    "id": "HP703",
+    "saga": "HP",
+    "grupo": "P7 · Reliquias · Parte 1",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Bosque de Dean helado y los Tres Hermanos",
+    "orden_md": "ordenes/HP703.md",
+    "archivo_destino": "descargas/HP703.png",
+    "referencias": [
+      "referencias/hp_bosque.png",
+      "referencias/hp_objetos_05.png",
+      "referencias/cr_volterra_perimetral.png"
+    ]
+  },
+  {
+    "id": "HP705",
+    "saga": "HP",
+    "grupo": "P7 · Reliquias · Parte 1",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · El Cuento de los Tres Hermanos en el puente",
+    "orden_md": "ordenes/HP705.md",
+    "archivo_destino": "descargas/HP705.png",
+    "referencias": [
+      "referencias/hp_objetos_05.png",
+      "hechos/HP305.png"
+    ]
+  },
+  {
+    "id": "HP801",
+    "saga": "HP",
+    "grupo": "P8 · Reliquias · Parte 2",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja Diadema de Ravenclaw, Copa de Hufflepuff y Espada",
+    "orden_md": "ordenes/HP801.md",
+    "archivo_destino": "descargas/HP801.png",
+    "referencias": [
+      "referencias/hp_objetos_04.png",
+      "referencias/hp_objetos_05.png",
+      "hechos/HP301.png"
+    ]
+  },
+  {
+    "id": "HP802",
+    "saga": "HP",
+    "grupo": "P8 · Reliquias · Parte 2",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico las tres Reliquias (Varita de Saúco, Piedra y Capa)",
+    "orden_md": "ordenes/HP802.md",
+    "archivo_destino": "descargas/HP802.png",
+    "referencias": [
+      "referencias/hp_objetos_05.png",
+      "hechos/HP102.png"
+    ]
+  },
+  {
+    "id": "HP803",
+    "saga": "HP",
+    "grupo": "P8 · Reliquias · Parte 2",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Gringotts y puente de Hogwarts al amanecer",
+    "orden_md": "ordenes/HP803.md",
+    "archivo_destino": "descargas/HP803.png",
+    "referencias": [
+      "referencias/hp_portada.png",
+      "referencias/hp_principales_01.png",
+      "referencias/cr_volterra_perimetral.png"
+    ]
+  },
+  {
+    "id": "HP805",
+    "saga": "HP",
+    "grupo": "P8 · Reliquias · Parte 2",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Panorámica épica final de Hogwarts al amanecer",
+    "orden_md": "ordenes/HP805.md",
+    "archivo_destino": "descargas/HP805.png",
+    "referencias": [
+      "referencias/hp_portada.png",
+      "referencias/hp_principales_01.png",
+      "hechos/HP305.png"
+    ]
+  },
+  {
+    "id": "HP901",
+    "saga": "HP",
+    "grupo": "Solapas de cubierta",
+    "nivel": "N5",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Solapa delantera · Objetos icónicos P1 a P4",
+    "orden_md": "ordenes/HP901.md",
+    "archivo_destino": "descargas/HP901.png",
+    "referencias": [
+      "referencias/hp_objetos_03.png",
+      "referencias/hp_objetos_04.png",
+      "hechos/HP102.png"
+    ]
+  },
+  {
+    "id": "HP902",
+    "saga": "HP",
+    "grupo": "Solapas de cubierta",
+    "nivel": "N5",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Solapa trasera · Objetos icónicos P5 a P8",
+    "orden_md": "ordenes/HP902.md",
+    "archivo_destino": "descargas/HP902.png",
+    "referencias": [
+      "referencias/hp_objetos_04.png",
+      "referencias/hp_objetos_05.png",
+      "referencias/hp_portada.png"
+    ]
+  },
+  {
+    "id": "MV101",
+    "saga": "MV",
+    "grupo": "Arco 1 · Loki y TVA",
+    "nivel": "N1",
+    "prioridad": "✅ YA HECHO",
+    "estado": "hecho",
+    "titulo": "Franja casco de Loki, TemPad y reloj analógico TVA",
+    "orden_md": "ordenes/MV101.md",
+    "archivo_destino": "hechos/MV101.png",
+    "referencias": [
+      "referencias/mv_tva.png",
+      "referencias/mv_arbol_temporal.png"
+    ]
+  },
+  {
+    "id": "MV105",
+    "saga": "MV",
+    "grupo": "Arco 1 · Loki y TVA",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · El Árbol Temporal y el trono de las líneas",
+    "orden_md": "ordenes/MV105.md",
+    "archivo_destino": "descargas/MV105.png",
+    "referencias": [
+      "referencias/mv_arbol_temporal.png",
+      "referencias/mv_tva.png"
+    ]
+  },
+  {
+    "id": "MV201",
+    "saga": "MV",
+    "grupo": "Arco 2 · Hulk y Gamma",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja laboratorio gamma y casco de Sakaar",
+    "orden_md": "ordenes/MV201.md",
+    "archivo_destino": "descargas/MV201.png",
+    "referencias": [
+      "referencias/mv_sakaar.png",
+      "hechos/MV101.png"
+    ]
+  },
+  {
+    "id": "MV202",
+    "saga": "MV",
+    "grupo": "Arco 2 · Hulk y Gamma",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico microscopio de Banner y tubos gamma",
+    "orden_md": "ordenes/MV202.md",
+    "archivo_destino": "descargas/MV202.png",
+    "referencias": [
+      "referencias/mv_tva.png",
+      "referencias/mv_sakaar.png"
+    ]
+  },
+  {
+    "id": "MV203",
+    "saga": "MV",
+    "grupo": "Arco 2 · Hulk y Gamma",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral laboratorio gamma de Bruce Banner",
+    "orden_md": "ordenes/MV203.md",
+    "archivo_destino": "descargas/MV203.png",
+    "referencias": [
+      "referencias/mv_tva.png",
+      "referencias/mv_sakaar.png"
+    ]
+  },
+  {
+    "id": "MV205",
+    "saga": "MV",
+    "grupo": "Arco 2 · Hulk y Gamma",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Hulk gladiador en la arena de Sakaar (HULK_CANON)",
+    "orden_md": "ordenes/MV205.md",
+    "archivo_destino": "descargas/MV205.png",
+    "referencias": [
+      "referencias/mv_sakaar.png",
+      "referencias/mv_asgard_stark.png"
+    ]
+  },
+  {
+    "id": "MV301",
+    "saga": "MV",
+    "grupo": "Arco 3 · Wakanda y Strange",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja Escudo, Mjolnir y Reactor Arc",
+    "orden_md": "ordenes/MV301.md",
+    "archivo_destino": "descargas/MV301.png",
+    "referencias": [
+      "referencias/mv_asgard_stark.png",
+      "hechos/MV101.png"
+    ]
+  },
+  {
+    "id": "MV302",
+    "saga": "MV",
+    "grupo": "Arco 3 · Wakanda y Strange",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico Sanctum Sanctorum moderno (DOCTOR_STRANGE_CANON)",
+    "orden_md": "ordenes/MV302.md",
+    "archivo_destino": "descargas/MV302.png",
+    "referencias": [
+      "referencias/mv_nueva_york.png",
+      "referencias/mv_asgard_stark.png"
+    ]
+  },
+  {
+    "id": "MV305",
+    "saga": "MV",
+    "grupo": "Arco 3 · Wakanda y Strange",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Panorámica de Wakanda y Birnin Zana",
+    "orden_md": "ordenes/MV305.md",
+    "archivo_destino": "descargas/MV305.png",
+    "referencias": [
+      "referencias/mv_wakanda_antiguo.png"
+    ]
+  },
+  {
+    "id": "MV401",
+    "saga": "MV",
+    "grupo": "Arco 4 · Vengadores y Espacio",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja lanzatelarañas y constelaciones de Guardianes",
+    "orden_md": "ordenes/MV401.md",
+    "archivo_destino": "descargas/MV401.png",
+    "referencias": [
+      "referencias/mv_nueva_york.png",
+      "hechos/MV101.png"
+    ]
+  },
+  {
+    "id": "MV402",
+    "saga": "MV",
+    "grupo": "Arco 4 · Vengadores y Espacio",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico Guardianes y nave espacial",
+    "orden_md": "ordenes/MV402.md",
+    "archivo_destino": "descargas/MV402.png",
+    "referencias": [
+      "referencias/mv_arbol_temporal.png",
+      "referencias/mv_asgard_stark.png"
+    ]
+  },
+  {
+    "id": "MV403",
+    "saga": "MV",
+    "grupo": "Arco 4 · Vengadores y Espacio",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Wakanda v4 corregido en A5 real",
+    "orden_md": "ordenes/MV403.md",
+    "archivo_destino": "descargas/MV403.png",
+    "referencias": [
+      "referencias/mv_wakanda_antiguo.png",
+      "referencias/mv_asgard_stark.png"
+    ]
+  },
+  {
+    "id": "MV405",
+    "saga": "MV",
+    "grupo": "Arco 4 · Vengadores y Espacio",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · Azoteas de Nueva York y telarañas al atardecer",
+    "orden_md": "ordenes/MV405.md",
+    "archivo_destino": "descargas/MV405.png",
+    "referencias": [
+      "referencias/mv_nueva_york.png"
+    ]
+  },
+  {
+    "id": "MV503",
+    "saga": "MV",
+    "grupo": "Arco 5 · Cierre Endgame",
+    "nivel": "N3",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Perimetral Torre Vengadores, Bifrost y Telar Temporal",
+    "orden_md": "ordenes/MV503.md",
+    "archivo_destino": "descargas/MV503.png",
+    "referencias": [
+      "referencias/mv_asgard_stark.png",
+      "referencias/mv_tva.png"
+    ]
+  },
+  {
+    "id": "MV505",
+    "saga": "MV",
+    "grupo": "Arco 5 · Cierre Endgame",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Telar Temporal y cúpula de la TVA (panorámica vertical)",
+    "orden_md": "ordenes/MV505.md",
+    "archivo_destino": "descargas/MV505.png",
+    "referencias": [
+      "referencias/mv_tva.png",
+      "referencias/mv_arbol_temporal.png"
+    ]
+  },
+  {
+    "id": "CR105",
+    "saga": "CR",
+    "grupo": "Película 1 · Crepúsculo",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · Bella y Edward en el prado de flores silvestres",
+    "orden_md": "ordenes/CR105.md",
+    "archivo_destino": "descargas/CR105.png",
+    "referencias": [
+      "referencias/cr_prado_personajes.png",
+      "referencias/cr_portada.png"
+    ]
+  },
+  {
+    "id": "CR205",
+    "saga": "CR",
+    "grupo": "Película 2 · Luna nueva",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · Plaza y torre del reloj de Volterra",
+    "orden_md": "ordenes/CR205.md",
+    "archivo_destino": "descargas/CR205.png",
+    "referencias": [
+      "referencias/cr_volterra_perimetral.png"
+    ]
+  },
+  {
+    "id": "CR305",
+    "saga": "CR",
+    "grupo": "Película 3 · Eclipse",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · La manada de lobos en First Beach bajo la niebla",
+    "orden_md": "ordenes/CR305.md",
+    "archivo_destino": "descargas/CR305.png",
+    "referencias": [
+      "referencias/cr_portada.png",
+      "referencias/cr_luna_franja.png"
+    ]
+  },
+  {
+    "id": "CR405",
+    "saga": "CR",
+    "grupo": "Película 4 · Amanecer P1",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · Altar de glicinas blancas de la boda en el bosque",
+    "orden_md": "ordenes/CR405.md",
+    "archivo_destino": "descargas/CR405.png",
+    "referencias": [
+      "referencias/cr_portada.png",
+      "referencias/cr_prado_personajes.png"
+    ]
+  },
+  {
+    "id": "CR505",
+    "saga": "CR",
+    "grupo": "Película 5 · Amanecer P2",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · La casa Cullen entre cedros y río de montaña",
+    "orden_md": "ordenes/CR505.md",
+    "archivo_destino": "descargas/CR505.png",
+    "referencias": [
+      "referencias/cr_portada.png",
+      "referencias/cr_prado_personajes.png"
+    ]
+  },
+  {
+    "id": "CR901",
+    "saga": "CR",
+    "grupo": "Solapas de cubierta",
+    "nivel": "N5",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Solapa delantera · Símbolos de Crepúsculo y Luna nueva",
+    "orden_md": "ordenes/CR901.md",
+    "archivo_destino": "descargas/CR901.png",
+    "referencias": [
+      "referencias/cr_portada.png",
+      "referencias/cr_manzana_asimetrico.png"
+    ]
+  },
+  {
+    "id": "CR902",
+    "saga": "CR",
+    "grupo": "Solapas de cubierta",
+    "nivel": "N5",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Solapa trasera · Símbolos de Eclipse y Amanecer",
+    "orden_md": "ordenes/CR902.md",
+    "archivo_destino": "descargas/CR902.png",
+    "referencias": [
+      "referencias/cr_volterra_perimetral.png",
+      "referencias/cr_prado_personajes.png"
+    ]
+  },
+  {
+    "id": "DR101",
+    "saga": "DR",
+    "grupo": "Edición V7 sin borde · Berk",
+    "nivel": "N1",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Franja siluetas de Desdentao y Furia Luminosa en vuelo",
+    "orden_md": "ordenes/DR101.md",
+    "archivo_destino": "descargas/DR101.png",
+    "referencias": [
+      "referencias/dr_romantico.png",
+      "hechos/HP301.png"
+    ]
+  },
+  {
+    "id": "DR102",
+    "saga": "DR",
+    "grupo": "Edición V7 sin borde · Berk",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico cuaderno de exploración, brújula y escudo vikingo",
+    "orden_md": "ordenes/DR102.md",
+    "archivo_destino": "descargas/DR102.png",
+    "referencias": [
+      "referencias/dr_romantico.png",
+      "hechos/HP102.png"
+    ]
+  },
+  {
+    "id": "DR203",
+    "saga": "DR",
+    "grupo": "Edición V7 sin borde · Dragones 2",
+    "nivel": "N3",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Perimetral santuario glaciar y archipiélago del norte",
+    "orden_md": "ordenes/DR203.md",
+    "archivo_destino": "descargas/DR203.png",
+    "referencias": [
+      "referencias/dr_romantico.png",
+      "referencias/dr_colorear_ref.png"
+    ]
+  },
+  {
+    "id": "DR303",
+    "saga": "DR",
+    "grupo": "Edición V7 sin borde · Mundo Oculto",
+    "nivel": "N3",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Perimetral cascada abisal del Mundo Oculto",
+    "orden_md": "ordenes/DR303.md",
+    "archivo_destino": "descargas/DR303.png",
+    "referencias": [
+      "referencias/dr_romantico.png",
+      "referencias/dr_colorear_ref.png"
+    ]
+  },
+  {
+    "id": "DR305",
+    "saga": "DR",
+    "grupo": "Edición V7 sin borde · Mundo Oculto",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · Desdentao y Furia Luminosa en el Mundo Oculto",
+    "orden_md": "ordenes/DR305.md",
+    "archivo_destino": "descargas/DR305.png",
+    "referencias": [
+      "referencias/dr_romantico.png",
+      "referencias/dr_colorear_ref.png"
+    ]
+  },
+  {
+    "id": "DR901",
+    "saga": "DR",
+    "grupo": "Solapas de cubierta",
+    "nivel": "N5",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Solapa delantera · El viaje desde Berk",
+    "orden_md": "ordenes/DR901.md",
+    "archivo_destino": "descargas/DR901.png",
+    "referencias": [
+      "referencias/dr_romantico.png",
+      "referencias/dr_colorear_ref.png"
+    ]
+  },
+  {
+    "id": "DR902",
+    "saga": "DR",
+    "grupo": "Solapas de cubierta",
+    "nivel": "N5",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Solapa trasera · Hacia el Mundo Oculto",
+    "orden_md": "ordenes/DR902.md",
+    "archivo_destino": "descargas/DR902.png",
+    "referencias": [
+      "referencias/dr_romantico.png",
+      "referencias/dr_colorear_ref.png"
+    ]
+  }
+]
