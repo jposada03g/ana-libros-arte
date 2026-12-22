@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "HP101",
+    "tanda": "T1_HP_P1_HOY",
+    "orden_ejecucion": 1,
+    "saga": "HP",
+    "grupo": "P1 · La Piedra Filosofal",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja Snitch y barcas del Lago Negro",
+    "archivo_salida": "descargas/HP101.png",
+    "referencias_locales": [
+      "referencias/hp_portada.png",
+      "hechos/HP301.png",
+      "referencias/cr_luna_franja.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP301.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_luna_franja.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP101` — Franja Snitch y barcas del Lago Negro) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_portada.png`, `hechos/HP301.png`, `referencias/cr_luna_franja.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP101:\nTop vignette (<=6% height): a tiny finely engraved Golden Snitch with outstretched delicate wings flanked by slender broom twigs and tiny subtle stars.\nBottom vignette (<=7% height): miniature row of three wooden student boats with tiny glowing lanterns gliding softly across calm Black Lake ripples, fading cleanly into white.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP103",
+    "tanda": "T1_HP_P1_HOY",
+    "orden_ejecucion": 2,
+    "saga": "HP",
+    "grupo": "P1 · La Piedra Filosofal",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Callejón Diagon y Expreso de Hogwarts",
+    "archivo_salida": "descargas/HP103.png",
+    "referencias_locales": [
+      "referencias/hp_portada.png",
+      "referencias/hp_principales_01.png",
+      "referencias/hp_principales_02.png",
+      "referencias/cr_volterra_perimetral.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_principales_01.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_principales_02.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_volterra_perimetral.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP103` — Perimetral Callejón Diagon y Expreso de Hogwarts) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_portada.png`, `referencias/hp_principales_01.png`, `referencias/hp_principales_02.png`, `referencias/cr_volterra_perimetral.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP103:\nSide margins (<=9% each): crooked charming Diagon Alley shopfronts with blank swinging signboards, stacked cauldrons, brooms, and tiny glowing street lanterns.\nTop band (<=10%): wispy steam clouds and distant Scottish Highlands silhouettes at upper corners.\nBottom panorama (<=15%): miniature Hogwarts Express steam locomotive crossing the curved stone viaduct arches beside the misty lake, fading cleanly upward to pure white.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP105",
+    "tanda": "T1_HP_P1_HOY",
+    "orden_ejecucion": 3,
+    "saga": "HP",
+    "grupo": "P1 · La Piedra Filosofal",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Gran Comedor, velas flotantes y Sombrero Seleccionador",
+    "archivo_salida": "descargas/HP105.png",
+    "referencias_locales": [
+      "referencias/hp_principales_01.png",
+      "referencias/hp_portada.png",
+      "hechos/HP305.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_principales_01.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP305.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP105` — Colorear · Gran Comedor, velas flotantes y Sombrero Seleccionador) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_principales_01.png`, `referencias/hp_portada.png`, `hechos/HP305.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR HP105:\nFull-page continuous scene designed for adult coloring (open white shapes, crisp black lines): inside the soaring Gothic Great Hall of Hogwarts, the detailed patched Sorting Hat resting on a wooden stool in the foreground beside a round spectacle pair, two blank rolled parchments, and an ornate brass hourglass; long wooden banquet tables lined with goblets and plates receding toward the tall stained-glass Gothic window under dozens of floating glowing candles and starry ceiling rafters. Keep banners blank (no words/letters).\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP104",
+    "tanda": "T1_HP_P1_HOY",
+    "orden_ejecucion": 4,
+    "saga": "HP",
+    "grupo": "P1 · La Piedra Filosofal",
+    "nivel": "N3",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Perimetral Gran Comedor, Espejo de Oesed y ajedrez mágico",
+    "archivo_salida": "descargas/HP104.png",
+    "referencias_locales": [
+      "referencias/hp_principales_01.png",
+      "referencias/hp_objetos_05.png",
+      "referencias/cr_volterra_perimetral.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_principales_01.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_05.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_volterra_perimetral.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP104` — Perimetral Gran Comedor, Espejo de Oesed y ajedrez mágico) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_principales_01.png`, `referencias/hp_objetos_05.png`, `referencias/cr_volterra_perimetral.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP104:\nTop band (<=10%): slender Gothic stone archways and tiny floating candles at the upper outer corners only.\nSide margins (<=9% each): tall carved stone columns with subtle ivy; bottom-left miniature Mirror of Erised ornate frame (empty glass), bottom-right carved stone chess knight and queen.\nBottom panorama (<=15%): perspective glimpse of checkered wizard chessboard floor fading softly into the center white.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP201",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 5,
+    "saga": "HP",
+    "grupo": "P2 · La Cámara Secreta",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja pluma de fénix y Ford Anglia volador",
+    "archivo_salida": "descargas/HP201.png",
+    "referencias_locales": [
+      "referencias/hp_portada.png",
+      "hechos/HP301.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP301.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP201` — Franja pluma de fénix y Ford Anglia volador) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_portada.png`, `hechos/HP301.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP201:\nTop vignette (<=6% height): a single graceful phoenix tail feather flanked by tiny subtle sparkling stars and delicate willow twigs.\nBottom vignette (<=7% height): tiny classic flying retro British sedan silhouette gliding between light wispy cloud curls over tiny tree tops, zero license-plate text.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP203",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 6,
+    "saga": "HP",
+    "grupo": "P2 · La Cámara Secreta",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral columnas de serpientes de la Cámara Secreta",
+    "archivo_salida": "descargas/HP203.png",
+    "referencias_locales": [
+      "referencias/hp_principales_02.png",
+      "referencias/hp_objetos_05.png",
+      "referencias/cr_volterra_perimetral.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_principales_02.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_05.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_volterra_perimetral.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP203` — Perimetral columnas de serpientes de la Cámara Secreta) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_principales_02.png`, `referencias/hp_objetos_05.png`, `referencias/cr_volterra_perimetral.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP203:\nLeft & right narrow side margins (<=9% each): carved ancient stone serpent pillars echoing the middle vignette of `referencias/hp_principales_02.png`, wrapped with carved coils.\nTop band (<=10%): damp vaulted cavern stone ribs at upper corners.\nBottom strip (<=15%): calm shallow stone pool reflections with the small gleaming Sword of Gryffindor resting on a rocky ledge beside a single phoenix feather.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP205",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 7,
+    "saga": "HP",
+    "grupo": "P2 · La Cámara Secreta",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Fawkes el fénix alzando el vuelo en la Cámara",
+    "archivo_salida": "descargas/HP205.png",
+    "referencias_locales": [
+      "referencias/hp_principales_02.png",
+      "referencias/hp_objetos_05.png",
+      "hechos/HP305.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_principales_02.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_05.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP305.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP205` — Colorear · Fawkes el fénix alzando el vuelo en la Cámara) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_principales_02.png`, `referencias/hp_objetos_05.png`, `hechos/HP305.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR HP205:\nFull-page continuous adult coloring scene (clean crisp black lines, open white shapes, zero solid black masses): the majestic phoenix Fawkes soaring upward with outstretched layered feathers and sweeping tail plumes through the vaulted stone Chamber of Secrets; carved serpent columns lining both sides, gentle rippling reflective water below, and the gleaming jeweled Sword of Gryffindor resting on an ancient stone plinth beside the patched Sorting Hat.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP303",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 8,
+    "saga": "HP",
+    "grupo": "P3 · El Prisionero de Azkaban",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Hogsmeade nevado, Casa de los Gritos y Buckbeak",
+    "archivo_salida": "descargas/HP303.png",
+    "referencias_locales": [
+      "referencias/hp_portada.png",
+      "referencias/hp_bosque.png",
+      "referencias/cr_volterra_perimetral.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_bosque.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_volterra_perimetral.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP303` — Perimetral Hogsmeade nevado, Casa de los Gritos y Buckbeak) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_portada.png`, `referencias/hp_bosque.png`, `referencias/cr_volterra_perimetral.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP303:\nTop band (<=10%): crescent-to-full moon veiled lightly in bare wintry branches and snowflakes at upper corners.\nSide margins (<=9% each): gnarled snowy pine trees and wrought-iron village lanterns.\nBottom panorama (<=15%): snow-covered skewed cottages of Hogsmeade leading toward a lonely crooked hilltop manor silhouette with one small proud hippogriff perched gently on a snowy crag.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP401",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 9,
+    "saga": "HP",
+    "grupo": "P4 · El Cáliz de Fuego",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja huevo dorado y setos del laberinto",
+    "archivo_salida": "descargas/HP401.png",
+    "referencias_locales": [
+      "referencias/hp_objetos_03.png",
+      "hechos/HP301.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_03.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP301.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP401` — Franja huevo dorado y setos del laberinto) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_objetos_03.png`, `hechos/HP301.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP401:\nTop vignette (<=6% height): a single small ornate closed Golden Egg with delicate filigree flanked by slender holly and ivy leaves.\nBottom vignette (<=7% height): narrow low engraved Triwizard hedge-maze silhouette with two subtle curling wisps of mist fading cleanly into white.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP403",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 10,
+    "saga": "HP",
+    "grupo": "P4 · El Cáliz de Fuego",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Cáliz, laberinto y un único Colacuerno Húngaro",
+    "archivo_salida": "descargas/HP403.png",
+    "referencias_locales": [
+      "referencias/hp_portada.png",
+      "referencias/hp_objetos_03.png",
+      "referencias/cr_volterra_perimetral.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_03.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_volterra_perimetral.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP403` — Perimetral Cáliz, laberinto y un único Colacuerno Húngaro) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_portada.png`, `referencias/hp_objetos_03.png`, `referencias/cr_volterra_perimetral.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP403:\nTop-left corner & left outer edge (<=9% width): the Goblet of Fire with wispy line-art flames trailing down a slender engraved stone castle-tower edge.\nRight outer edge (<=9% width): narrow Triwizard labyrinth hedges with ivy and one small ornate closed Golden Egg near the corner.\nBottom scenic strip (<=15% height): ONE single dark-scaled realistic Hungarian Horntail dragon perched low on rocky crags beside the Black Lake shoreline (NO twin mirror dragons, NO cartoon dragon).\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP405",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 11,
+    "saga": "HP",
+    "grupo": "P4 · El Cáliz de Fuego",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Colacuerno Húngaro sobre las torres de Hogwarts",
+    "archivo_salida": "descargas/HP405.png",
+    "referencias_locales": [
+      "referencias/hp_portada.png",
+      "hechos/HP305.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP305.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP405` — Colorear · Colacuerno Húngaro sobre las torres de Hogwarts) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_portada.png`, `hechos/HP305.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR HP405:\nFull-page continuous adult coloring illustration (crisp fine black lines, open white shapes, zero heavy black blocks): ONE fierce yet majestic realistic Hungarian Horntail dragon with wide leathery wings, spiked tail, and horned crest gliding dynamically past the tall stone spires and arched viaduct bridge of Hogwarts castle; mountain peaks, swirling open clouds, and pine cliffs framing the bottom edge.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP501",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 12,
+    "saga": "HP",
+    "grupo": "P5 · La Orden del Fénix",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja esfera de profecía y varitas del ED",
+    "archivo_salida": "descargas/HP501.png",
+    "referencias_locales": [
+      "referencias/hp_principales_02.png",
+      "hechos/HP301.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_principales_02.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP301.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP501` — Franja esfera de profecía y varitas del ED) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_principales_02.png`, `hechos/HP301.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP501:\nTop vignette (<=6% height): a single glowing glass prophecy orb with delicate internal swirling smoke wisps resting on a tiny brass clasp between thin starry rays.\nBottom vignette (<=7% height): two slim crossed carved wooden wands resting lightly over delicate holly leaves and a tiny blank stamped coin.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP503",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 13,
+    "saga": "HP",
+    "grupo": "P5 · La Orden del Fénix",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Atrio del Ministerio y siluetas de Thestrals",
+    "archivo_salida": "descargas/HP503.png",
+    "referencias_locales": [
+      "referencias/hp_principales_02.png",
+      "referencias/cr_volterra_perimetral.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_principales_02.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_volterra_perimetral.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP503` — Perimetral Atrio del Ministerio y siluetas de Thestrals) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_principales_02.png`, `referencias/cr_volterra_perimetral.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP503:\nLeft & right narrow side margins (<=9% each): towering glazed-tile Ministry atrium arches and tall green-flamed hearth silhouettes echoing the right vignette of `referencias/hp_principales_02.png`.\nTop band (<=10%): fine arched glass vaulted skylight ribs in upper corners.\nBottom scenic strip (<=15%): misty Forbidden Forest treetops with two graceful distant winged Thestrals gliding serenely upward above the canopy.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP505",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 14,
+    "saga": "HP",
+    "grupo": "P5 · La Orden del Fénix",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Los Thestrals volando hacia el cielo estrellado",
+    "archivo_salida": "descargas/HP505.png",
+    "referencias_locales": [
+      "referencias/hp_bosque.png",
+      "hechos/HP305.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_bosque.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP305.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP505` — Colorear · Los Thestrals volando hacia el cielo estrellado) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_bosque.png`, `hechos/HP305.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR HP505:\nFull-page continuous adult coloring scene (clean open white shapes, fine crisp black contours): two noble slender winged Thestrals soaring gracefully above a clearing of ancient pine trees and ferns beneath a serene starry night sky with a thin crescent moon and wispy open clouds; faint distant lights of Hogwarts gleaming softly on the far rocky horizon.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP601",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 15,
+    "saga": "HP",
+    "grupo": "P6 · El Misterio del Príncipe",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja Felix Felicis y espirales del Pensadero",
+    "archivo_salida": "descargas/HP601.png",
+    "referencias_locales": [
+      "referencias/hp_pociones.png",
+      "referencias/hp_objetos_03.png",
+      "hechos/HP301.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_pociones.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_03.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP301.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP601` — Franja Felix Felicis y espirales del Pensadero) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_pociones.png`, `referencias/hp_objetos_03.png`, `hechos/HP301.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP601:\nTop vignette (<=6% height): one tiny elegant stoppered teardrop vial (Felix Felicis) with subtle swirling liquid lines flanked by delicate botanical lavender sprigs.\nBottom vignette (<=7% height): gentle horizontal swirling memory wisps rising softly from a shallow engraved stone Pensieve rim.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP603",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 16,
+    "saga": "HP",
+    "grupo": "P6 · El Misterio del Príncipe",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Torre de Astronomía y barca en la cueva marina",
+    "archivo_salida": "descargas/HP603.png",
+    "referencias_locales": [
+      "referencias/hp_portada.png",
+      "referencias/hp_objetos_04.png",
+      "referencias/cr_volterra_perimetral.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_04.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_volterra_perimetral.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP603` — Perimetral Torre de Astronomía y barca en la cueva marina) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_portada.png`, `referencias/hp_objetos_04.png`, `referencias/cr_volterra_perimetral.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP603:\nTop band (<=10%): delicate antique brass astrolabe arcs and starry constellations framing the upper outer corners.\nNarrow side margins (<=9% each): rugged vertical coastal sea-cliff rock formations and slim Astronomy Tower stonework.\nBottom scenic strip (<=15%): dark glassy underground cavern lake with one tiny lantern-lit wooden rowboat approaching a rocky island basin, fading softly upward into pure white.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP605",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 17,
+    "saga": "HP",
+    "grupo": "P6 · El Misterio del Príncipe",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · El Pensadero y los recuerdos luminosos",
+    "archivo_salida": "descargas/HP605.png",
+    "referencias_locales": [
+      "referencias/hp_objetos_03.png",
+      "hechos/HP305.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_03.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP305.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP605` — Colorear · El Pensadero y los recuerdos luminosos) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_objetos_03.png`, `hechos/HP305.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR HP605:\nFull-page continuous adult coloring scene (crisp fine black contours, open white shapes, zero heavy dark shading): the intricately carved stone Pensieve basin (faithful to bottom-left quadrant of `referencias/hp_objetos_03.png`) sitting on a carved pedestal in a grand arched study; delicate luminous ribbons of memory swirling upward among arched shelves of antique blank books, crystal potion phials, and tall leaded Gothic windows looking onto starry night clouds.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP701",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 18,
+    "saga": "HP",
+    "grupo": "P7 · Reliquias · Parte 1",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja símbolo de las Reliquias y tienda de campaña en el bosque",
+    "archivo_salida": "descargas/HP701.png",
+    "referencias_locales": [
+      "referencias/hp_bosque.png",
+      "hechos/HP301.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_bosque.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP301.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP701` — Franja símbolo de las Reliquias y tienda de campaña en el bosque) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_bosque.png`, `hechos/HP301.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP701:\nTop vignette (<=6% height): a tiny delicate geometric Deathly Hallows emblem (triangle, circle, vertical line drawn organically in fine ink) flanked by slender wintry twigs.\nBottom vignette (<=7% height): miniature lone canvas camping tent nestled between tiny pine silhouettes with a gentle wisp of lantern glow fading into white.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP703",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 19,
+    "saga": "HP",
+    "grupo": "P7 · Reliquias · Parte 1",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Bosque de Dean helado y los Tres Hermanos",
+    "archivo_salida": "descargas/HP703.png",
+    "referencias_locales": [
+      "referencias/hp_bosque.png",
+      "referencias/hp_objetos_05.png",
+      "referencias/cr_volterra_perimetral.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_bosque.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_05.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_volterra_perimetral.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP703` — Perimetral Bosque de Dean helado y los Tres Hermanos) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_bosque.png`, `referencias/hp_objetos_05.png`, `referencias/cr_volterra_perimetral.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP703:\nSide margins (<=9% each): tall frost-dusted ancient silver birch and pine trunks with delicate hanging lichen.\nTop band (<=10%): interlocking wintry branches against clear white sky.\nBottom scenic strip (<=15%): quiet snowy forest glade with a small frozen pool glinting beside an ornate stone archway bridge and three tiny silhouetted storybook travelers standing peacefully together.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP705",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 20,
+    "saga": "HP",
+    "grupo": "P7 · Reliquias · Parte 1",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · El Cuento de los Tres Hermanos en el puente",
+    "archivo_salida": "descargas/HP705.png",
+    "referencias_locales": [
+      "referencias/hp_objetos_05.png",
+      "hechos/HP305.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_05.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP305.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP705` — Colorear · El Cuento de los Tres Hermanos en el puente) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_objetos_05.png`, `hechos/HP305.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR HP705:\nFull-page continuous woodcut/fairy-tale inspired adult coloring scene (clean open white shapes, crisp black lines, zero solid black fills): an arched ancient stone bridge crossing a swirling twilight river between twisted storybook trees; three cloaked brothers facing a tall ethereal hooded figure drawn in graceful flowing open linework, surrounded by starry skies, crescent moon, curling mist ribbons, and intricate botanical borders along the riverbank.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP801",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 21,
+    "saga": "HP",
+    "grupo": "P8 · Reliquias · Parte 2",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja Diadema de Ravenclaw, Copa de Hufflepuff y Espada",
+    "archivo_salida": "descargas/HP801.png",
+    "referencias_locales": [
+      "referencias/hp_objetos_04.png",
+      "referencias/hp_objetos_05.png",
+      "hechos/HP301.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_04.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_05.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP301.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP801` — Franja Diadema de Ravenclaw, Copa de Hufflepuff y Espada) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_objetos_04.png`, `referencias/hp_objetos_05.png`, `hechos/HP301.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP801:\nTop vignette (<=6% height): miniature winged eagle Diadem of Ravenclaw (faithful to bottom-right quadrant of `referencias/hp_objetos_04.png`) flanked by fine stars.\nBottom vignette (<=7% height): miniature ornate Hufflepuff Cup beside a slim horizontal Sword of Gryffindor flanked by delicate laurel sprigs.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP803",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 22,
+    "saga": "HP",
+    "grupo": "P8 · Reliquias · Parte 2",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Gringotts y puente de Hogwarts al amanecer",
+    "archivo_salida": "descargas/HP803.png",
+    "referencias_locales": [
+      "referencias/hp_portada.png",
+      "referencias/hp_principales_01.png",
+      "referencias/cr_volterra_perimetral.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_principales_01.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_volterra_perimetral.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP803` — Perimetral Gringotts y puente de Hogwarts al amanecer) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_portada.png`, `referencias/hp_principales_01.png`, `referencias/cr_volterra_perimetral.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP803:\nLeft & right side margins (<=9% each): noble carved white marble columns (echoing Gringotts) giving way subtly to cracked weathered castle masonry and ivy.\nTop band (<=10%): radiant delicate morning sunbeams rising over distant peaks, with one tiny distant escaping pale dragon silhouette near the upper-left corner.\nBottom panorama (<=15%): the iconic stone viaduct bridge and triumphant serene silhouette of Hogwarts castle standing against the calm sunrise lake.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP805",
+    "tanda": "T2_HP_P2_P8_IMPRESCINDIBLES",
+    "orden_ejecucion": 23,
+    "saga": "HP",
+    "grupo": "P8 · Reliquias · Parte 2",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Panorámica épica final de Hogwarts al amanecer",
+    "archivo_salida": "descargas/HP805.png",
+    "referencias_locales": [
+      "referencias/hp_portada.png",
+      "referencias/hp_principales_01.png",
+      "hechos/HP305.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_principales_01.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP305.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP805` — Colorear · Panorámica épica final de Hogwarts al amanecer) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_portada.png`, `referencias/hp_principales_01.png`, `hechos/HP305.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR HP805:\nFull-page continuous grand finale adult coloring illustration (crisp fine black lines, open white shapes, zero heavy dark fills): a breathtaking sunrise view of Hogwarts castle atop the Highlands cliff, radiant open morning sunbeams fanning behind the spires across calm layered clouds; the stone viaduct below with the tiny distant Hogwarts Express departing along the shore, mirrored softly in the wide Black Lake bordered by wildflowers, ferns, and Scottish pines.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP202",
+    "tanda": "T3_HP_EXTRAS",
+    "orden_ejecucion": 24,
+    "saga": "HP",
+    "grupo": "P2 · La Cámara Secreta",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico diario con colmillo y La Madriguera",
+    "archivo_salida": "descargas/HP202.png",
+    "referencias_locales": [
+      "referencias/hp_objetos_04.png",
+      "hechos/HP102.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_04.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP102.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP202` — Asimétrico diario con colmillo y La Madriguera) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_objetos_04.png`, `hechos/HP102.png`.\n\nLAYOUT — ASYMMETRIC LIGHT PERIMETER (DO NOT MAKE IT MIRROR-SYMMETRICAL):\n- Place the main focal vignette in the BOTTOM-LEFT corner (strictly within lowest 14% of height and left 34% of width).\n- Place a smaller complementary detail in the TOP-RIGHT corner (strictly within top 10% of height and right 28% of width).\n- Link lightly with ultra-thin organic filigree confined STRICTLY to the outermost 7% right edge (optional tiny subtle sprig in top-left corner only).\n- The ENTIRE central rectangle x=10%..90%, y=10%..87% MUST remain 100% PURE SOLID WHITE EMPTY. Nothing protrudes into it.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP202:\nBottom-left focal vignette: leather-bound blank diary pierced cleanly by one curved basilisk fang (faithful to top-left quadrant of `referencias/hp_objetos_04.png`), resting beside a tiny potted mandrake leaf.\nTop-right complementary detail: tiny whimsical stacked crooked cottage roof silhouettes inspired by The Burrow, with a delicate thin vine running down the outer right 7% edge.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP402",
+    "tanda": "T3_HP_EXTRAS",
+    "orden_ejecucion": 25,
+    "saga": "HP",
+    "grupo": "P4 · El Cáliz de Fuego",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico Cáliz de Fuego y cristales del Baile de Navidad",
+    "archivo_salida": "descargas/HP402.png",
+    "referencias_locales": [
+      "referencias/hp_objetos_03.png",
+      "hechos/HP102.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_03.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP102.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP402` — Asimétrico Cáliz de Fuego y cristales del Baile de Navidad) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_objetos_03.png`, `hechos/HP102.png`.\n\nLAYOUT — ASYMMETRIC LIGHT PERIMETER (DO NOT MAKE IT MIRROR-SYMMETRICAL):\n- Place the main focal vignette in the BOTTOM-LEFT corner (strictly within lowest 14% of height and left 34% of width).\n- Place a smaller complementary detail in the TOP-RIGHT corner (strictly within top 10% of height and right 28% of width).\n- Link lightly with ultra-thin organic filigree confined STRICTLY to the outermost 7% right edge (optional tiny subtle sprig in top-left corner only).\n- The ENTIRE central rectangle x=10%..90%, y=10%..87% MUST remain 100% PURE SOLID WHITE EMPTY. Nothing protrudes into it.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP402:\nBottom-left focal vignette: finely engraved wooden-and-leaf Goblet of Fire with delicate line-art flames (faithful to bottom-right quadrant of `referencias/hp_objetos_03.png`).\nTop-right complementary detail: ornate delicate crystalline icicle & snowflake chandelier cluster from the Yule Ball with an ultra-thin frosted vine down the outer right 7% margin.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP502",
+    "tanda": "T3_HP_EXTRAS",
+    "orden_ejecucion": 26,
+    "saga": "HP",
+    "grupo": "P5 · La Orden del Fénix",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico farola de Grimmauld Place y pluma ornamental",
+    "archivo_salida": "descargas/HP502.png",
+    "referencias_locales": [
+      "referencias/hp_objetos_03.png",
+      "hechos/HP102.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_03.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP102.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP502` — Asimétrico farola de Grimmauld Place y pluma ornamental) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_objetos_03.png`, `hechos/HP102.png`.\n\nLAYOUT — ASYMMETRIC LIGHT PERIMETER (DO NOT MAKE IT MIRROR-SYMMETRICAL):\n- Place the main focal vignette in the BOTTOM-LEFT corner (strictly within lowest 14% of height and left 34% of width).\n- Place a smaller complementary detail in the TOP-RIGHT corner (strictly within top 10% of height and right 28% of width).\n- Link lightly with ultra-thin organic filigree confined STRICTLY to the outermost 7% right edge (optional tiny subtle sprig in top-left corner only).\n- The ENTIRE central rectangle x=10%..90%, y=10%..87% MUST remain 100% PURE SOLID WHITE EMPTY. Nothing protrudes into it.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP502:\nBottom-left focal vignette: a vintage London wrought-iron townhouse doorstep lamp, rolled blank parchment with ribbon, and carved wand.\nTop-right complementary detail: ornate slender brass birdcage silhouette and quill feather linked by a delicate ironwork scroll down the outer right 7% edge.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP702",
+    "tanda": "T3_HP_EXTRAS",
+    "orden_ejecucion": 27,
+    "saga": "HP",
+    "grupo": "P7 · Reliquias · Parte 1",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico Guardapelo de Slytherin, Desiluminador y nieve del Valle de Godric",
+    "archivo_salida": "descargas/HP702.png",
+    "referencias_locales": [
+      "referencias/hp_objetos_04.png",
+      "hechos/HP102.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_04.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP102.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP702` — Asimétrico Guardapelo de Slytherin, Desiluminador y nieve del Valle de Godric) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_objetos_04.png`, `hechos/HP102.png`.\n\nLAYOUT — ASYMMETRIC LIGHT PERIMETER (DO NOT MAKE IT MIRROR-SYMMETRICAL):\n- Place the main focal vignette in the BOTTOM-LEFT corner (strictly within lowest 14% of height and left 34% of width).\n- Place a smaller complementary detail in the TOP-RIGHT corner (strictly within top 10% of height and right 28% of width).\n- Link lightly with ultra-thin organic filigree confined STRICTLY to the outermost 7% right edge (optional tiny subtle sprig in top-left corner only).\n- The ENTIRE central rectangle x=10%..90%, y=10%..87% MUST remain 100% PURE SOLID WHITE EMPTY. Nothing protrudes into it.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP702:\nBottom-left focal vignette: ornate oval Slytherin locket with coiled snake (faithful to top-right quadrant of `referencias/hp_objetos_04.png`) beside a small vintage brass lighter (Deluminator).\nTop-right complementary detail: delicate falling snowflakes and a tiny snowy church steeple silhouette with bare winter vines along the outer right 7% margin.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP802",
+    "tanda": "T3_HP_EXTRAS",
+    "orden_ejecucion": 28,
+    "saga": "HP",
+    "grupo": "P8 · Reliquias · Parte 2",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico las tres Reliquias (Varita de Saúco, Piedra y Capa)",
+    "archivo_salida": "descargas/HP802.png",
+    "referencias_locales": [
+      "referencias/hp_objetos_05.png",
+      "hechos/HP102.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_05.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP102.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP802` — Asimétrico las tres Reliquias (Varita de Saúco, Piedra y Capa)) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_objetos_05.png`, `hechos/HP102.png`.\n\nLAYOUT — ASYMMETRIC LIGHT PERIMETER (DO NOT MAKE IT MIRROR-SYMMETRICAL):\n- Place the main focal vignette in the BOTTOM-LEFT corner (strictly within lowest 14% of height and left 34% of width).\n- Place a smaller complementary detail in the TOP-RIGHT corner (strictly within top 10% of height and right 28% of width).\n- Link lightly with ultra-thin organic filigree confined STRICTLY to the outermost 7% right edge (optional tiny subtle sprig in top-left corner only).\n- The ENTIRE central rectangle x=10%..90%, y=10%..87% MUST remain 100% PURE SOLID WHITE EMPTY. Nothing protrudes into it.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP802:\nBottom-left focal vignette: the Elder Wand, faceted Resurrection Stone ring, and folded flowing patterned Invisibility Cloak (faithful to top-left quadrant of `referencias/hp_objetos_05.png`).\nTop-right complementary detail: delicate sunrise rays and soaring distant owl silhouette connected by ultra-thin botanical ivy down the outer right 7% edge.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP901",
+    "tanda": "T3_HP_EXTRAS",
+    "orden_ejecucion": 29,
+    "saga": "HP",
+    "grupo": "Solapas de cubierta",
+    "nivel": "N5",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Solapa delantera · Objetos icónicos P1 a P4",
+    "archivo_salida": "descargas/HP901.png",
+    "referencias_locales": [
+      "referencias/hp_objetos_03.png",
+      "referencias/hp_objetos_04.png",
+      "hechos/HP102.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_03.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_04.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP102.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP901` — Solapa delantera · Objetos icónicos P1 a P4) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_objetos_03.png`, `referencias/hp_objetos_04.png`, `hechos/HP102.png`.\n\nLAYOUT — SLENDER VERTICAL BOOK FLAP ILLUSTRATION:\n- Vertical narrow editorial panel (centered with generous pure white outer margins, no rectangular outer border line).\n- Arrange 4 iconic story milestones/objects flowing organically from TOP to BOTTOM in chronological order, connected lightly by delicate botanical/atmospheric wisps.\n- Keep clean open spacing between the 4 milestones so each reads clearly at a glance when folded.\n\nSPECIFIC MOTIF FOR HP901:\nFour vertical milestones flowing top to bottom connected by delicate starry magic swirls:\n1) Blank wax-sealed letter + round spectacles (P1).\n2) Pierced diary with basilisk fang + phoenix feather (P2).\n3) Time-Turner + tiny stag silhouette (P3).\n4) Goblet of Fire + ornate Golden Egg (P4).\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP902",
+    "tanda": "T3_HP_EXTRAS",
+    "orden_ejecucion": 30,
+    "saga": "HP",
+    "grupo": "Solapas de cubierta",
+    "nivel": "N5",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Solapa trasera · Objetos icónicos P5 a P8",
+    "archivo_salida": "descargas/HP902.png",
+    "referencias_locales": [
+      "referencias/hp_objetos_04.png",
+      "referencias/hp_objetos_05.png",
+      "referencias/hp_portada.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_04.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_objetos_05.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP902` — Solapa trasera · Objetos icónicos P5 a P8) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_objetos_04.png`, `referencias/hp_objetos_05.png`, `referencias/hp_portada.png`.\n\nLAYOUT — SLENDER VERTICAL BOOK FLAP ILLUSTRATION:\n- Vertical narrow editorial panel (centered with generous pure white outer margins, no rectangular outer border line).\n- Arrange 4 iconic story milestones/objects flowing organically from TOP to BOTTOM in chronological order, connected lightly by delicate botanical/atmospheric wisps.\n- Keep clean open spacing between the 4 milestones so each reads clearly at a glance when folded.\n\nSPECIFIC MOTIF FOR HP902:\nFour vertical milestones flowing top to bottom connected by delicate starry magic swirls:\n1) Glowing glass prophecy orb + crossed wands (P5).\n2) Carved Pensieve + teardrop potion vial (P6).\n3) Slytherin locket + canvas tent under pines (P7).\n4) Elder Wand, Resurrection Stone ring & folded cloak + distant sunrise Hogwarts spire (P8).\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV105",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 31,
+    "saga": "MV",
+    "grupo": "Arco 1 · Loki y TVA",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · El Árbol Temporal y el trono de las líneas",
+    "archivo_salida": "descargas/MV105.png",
+    "referencias_locales": [
+      "referencias/mv_arbol_temporal.png",
+      "referencias/mv_tva.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_arbol_temporal.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_tva.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV105` — Colorear · El Árbol Temporal y el trono de las líneas) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_arbol_temporal.png`, `referencias/mv_tva.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR MV105:\nFull-page continuous adult coloring scene (clean open white shapes, crisp black lines): the cosmic Yggdrasil-like Tree of Timelines glowing upward into radiant swirling ribbons of time, framed by the fractured obsidian cliffs of the Citadel at the End of Time; at the base, the empty classic Loki horned helmet (LOKI_CANON) resting gracefully on a stone step beside an open blank TemPad.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV201",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 32,
+    "saga": "MV",
+    "grupo": "Arco 2 · Hulk y Gamma",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja laboratorio gamma y casco de Sakaar",
+    "archivo_salida": "descargas/MV201.png",
+    "referencias_locales": [
+      "referencias/mv_sakaar.png",
+      "hechos/MV101.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_sakaar.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/MV101.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV201` — Franja laboratorio gamma y casco de Sakaar) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_sakaar.png`, `hechos/MV101.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR MV201:\nTop vignette (<=6% height): tiny miniature crested Hulk Sakaar gladiator helmet flanked by delicate horizontal riveted metal plates.\nBottom vignette (<=7% height): tiny neat row of scientific glass flasks, blank analog pressure dial, and safety goggles resting on a lab ledge.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV202",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 33,
+    "saga": "MV",
+    "grupo": "Arco 2 · Hulk y Gamma",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico microscopio de Banner y tubos gamma",
+    "archivo_salida": "descargas/MV202.png",
+    "referencias_locales": [
+      "referencias/mv_tva.png",
+      "referencias/mv_sakaar.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_tva.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_sakaar.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV202` — Asimétrico microscopio de Banner y tubos gamma) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_tva.png`, `referencias/mv_sakaar.png`.\n\nLAYOUT — ASYMMETRIC LIGHT PERIMETER (DO NOT MAKE IT MIRROR-SYMMETRICAL):\n- Place the main focal vignette in the BOTTOM-LEFT corner (strictly within lowest 14% of height and left 34% of width).\n- Place a smaller complementary detail in the TOP-RIGHT corner (strictly within top 10% of height and right 28% of width).\n- Link lightly with ultra-thin organic filigree confined STRICTLY to the outermost 7% right edge (optional tiny subtle sprig in top-left corner only).\n- The ENTIRE central rectangle x=10%..90%, y=10%..87% MUST remain 100% PURE SOLID WHITE EMPTY. Nothing protrudes into it.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR MV202:\nBottom-left focal vignette: detailed vintage-modern laboratory microscope beside two cylindrical glass containment flasks and broken safety goggles (no formulas or letters).\nTop-right complementary detail: cracked concrete corner with slim coiled lab tubing running tightly down the outer right 7% edge.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV203",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 34,
+    "saga": "MV",
+    "grupo": "Arco 2 · Hulk y Gamma",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral laboratorio gamma de Bruce Banner",
+    "archivo_salida": "descargas/MV203.png",
+    "referencias_locales": [
+      "referencias/mv_tva.png",
+      "referencias/mv_sakaar.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_tva.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_sakaar.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV203` — Perimetral laboratorio gamma de Bruce Banner) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_tva.png`, `referencias/mv_sakaar.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR MV203:\nTop band (<=10%): cracked cylindrical gamma chamber tubing and blank scientific cooling coils across upper corners.\nSide margins (<=9% each): ultra-narrow lab conduits and fractured concrete columns.\nBottom scenic strip (<=15%): richly detailed scientist bench with glass flasks, electron microscope, blank analog dials, and subtle rubble fading cleanly upward into pure white. No people or formulas.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV205",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 35,
+    "saga": "MV",
+    "grupo": "Arco 2 · Hulk y Gamma",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Hulk gladiador en la arena de Sakaar (HULK_CANON)",
+    "archivo_salida": "descargas/MV205.png",
+    "referencias_locales": [
+      "referencias/mv_sakaar.png",
+      "referencias/mv_asgard_stark.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_sakaar.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_asgard_stark.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV205` — Colorear · Hulk gladiador en la arena de Sakaar (HULK_CANON)) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_sakaar.png`, `referencias/mv_asgard_stark.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR MV205:\nFull-page continuous adult coloring scene (clean open white shapes, fine crisp black lines, zero solid black masses): HULK_CANON standing heroically yet calmly on rocky ground in the Sakaar arena — realistic mature adult muscular anatomy (NOT cartoonish), short tousled dark hair, wearing his exact crested Sakaar gladiator helmet and shoulder armor matching `referencias/mv_sakaar.png`, holding his ceremonial arena hammer loosely at his side; behind him the towering scrap-built alien arena walls, banners without text, and two ringed moons in an open sky.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV301",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 36,
+    "saga": "MV",
+    "grupo": "Arco 3 · Wakanda y Strange",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja Escudo, Mjolnir y Reactor Arc",
+    "archivo_salida": "descargas/MV301.png",
+    "referencias_locales": [
+      "referencias/mv_asgard_stark.png",
+      "hechos/MV101.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_asgard_stark.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/MV101.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV301` — Franja Escudo, Mjolnir y Reactor Arc) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_asgard_stark.png`, `hechos/MV101.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR MV301:\nTop vignette (<=6% height): tiny geometric circular shield crest crossed delicately behind Mjolnir with leather strap (minimalist horizontal line engraving).\nBottom vignette (<=7% height): tiny circular sleek Arc Reactor module flanked by fine mechanical cables fading cleanly into white.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV302",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 37,
+    "saga": "MV",
+    "grupo": "Arco 3 · Wakanda y Strange",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico Sanctum Sanctorum moderno (DOCTOR_STRANGE_CANON)",
+    "archivo_salida": "descargas/MV302.png",
+    "referencias_locales": [
+      "referencias/mv_nueva_york.png",
+      "referencias/mv_asgard_stark.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_nueva_york.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_asgard_stark.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV302` — Asimétrico Sanctum Sanctorum moderno (DOCTOR_STRANGE_CANON)) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_nueva_york.png`, `referencias/mv_asgard_stark.png`.\n\nLAYOUT — ASYMMETRIC LIGHT PERIMETER (DO NOT MAKE IT MIRROR-SYMMETRICAL):\n- Place the main focal vignette in the BOTTOM-LEFT corner (strictly within lowest 14% of height and left 34% of width).\n- Place a smaller complementary detail in the TOP-RIGHT corner (strictly within top 10% of height and right 28% of width).\n- Link lightly with ultra-thin organic filigree confined STRICTLY to the outermost 7% right edge (optional tiny subtle sprig in top-left corner only).\n- The ENTIRE central rectangle x=10%..90%, y=10%..87% MUST remain 100% PURE SOLID WHITE EMPTY. Nothing protrudes into it.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR MV302:\nBottom-left focal vignette: ornate modern antique brass timepiece, delicate swirling geometric mandala halo, and stacked spell-free leather books.\nTop-right complementary detail: circular curved leaded Sanctum window rose (no letters) with slim Greenwich brick ivy down the outer right 7% edge.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV305",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 38,
+    "saga": "MV",
+    "grupo": "Arco 3 · Wakanda y Strange",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Panorámica de Wakanda y Birnin Zana",
+    "archivo_salida": "descargas/MV305.png",
+    "referencias_locales": [
+      "referencias/mv_wakanda_antiguo.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_wakanda_antiguo.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV305` — Colorear · Panorámica de Wakanda y Birnin Zana) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_wakanda_antiguo.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR MV305:\nFull-page continuous adult coloring scene (clean open white shapes, crisp fine lines): breathtaking overlook of Birnin Zana with curved afrofuturist skyscrapers, tiered round royal halls, majestic cascading waterfalls plunging into tropical pools, graceful acacias and lush ferns, and sleek flying Wakandan craft overhead under open clouds.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV401",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 39,
+    "saga": "MV",
+    "grupo": "Arco 4 · Vengadores y Espacio",
+    "nivel": "N1",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Franja lanzatelarañas y constelaciones de Guardianes",
+    "archivo_salida": "descargas/MV401.png",
+    "referencias_locales": [
+      "referencias/mv_nueva_york.png",
+      "hechos/MV101.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_nueva_york.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/MV101.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV401` — Franja lanzatelarañas y constelaciones de Guardianes) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_nueva_york.png`, `hechos/MV101.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR MV401:\nTop vignette (<=6% height): tiny sleek mechanical wrist web-shooter nestled between delicate horizontal silk web strands.\nBottom vignette (<=7% height): tiny silhouette of a sleek cosmic starship gliding across faint starlines and crescent moon horizon.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV402",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 40,
+    "saga": "MV",
+    "grupo": "Arco 4 · Vengadores y Espacio",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico Guardianes y nave espacial",
+    "archivo_salida": "descargas/MV402.png",
+    "referencias_locales": [
+      "referencias/mv_arbol_temporal.png",
+      "referencias/mv_asgard_stark.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_arbol_temporal.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_asgard_stark.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV402` — Asimétrico Guardianes y nave espacial) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_arbol_temporal.png`, `referencias/mv_asgard_stark.png`.\n\nLAYOUT — ASYMMETRIC LIGHT PERIMETER (DO NOT MAKE IT MIRROR-SYMMETRICAL):\n- Place the main focal vignette in the BOTTOM-LEFT corner (strictly within lowest 14% of height and left 34% of width).\n- Place a smaller complementary detail in the TOP-RIGHT corner (strictly within top 10% of height and right 28% of width).\n- Link lightly with ultra-thin organic filigree confined STRICTLY to the outermost 7% right edge (optional tiny subtle sprig in top-left corner only).\n- The ENTIRE central rectangle x=10%..90%, y=10%..87% MUST remain 100% PURE SOLID WHITE EMPTY. Nothing protrudes into it.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR MV402:\nBottom-left focal vignette: miniature empty retro cassette tape (blank label, zero text) beside a tiny potted sapling twig and metallic star-orb.\nTop-right complementary detail: delicate cosmic nebula swirls and distant sleek starship linked by fine dotted star-trajectories down the outer right 7% edge.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV403",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 41,
+    "saga": "MV",
+    "grupo": "Arco 4 · Vengadores y Espacio",
+    "nivel": "N3",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Perimetral Wakanda v4 corregido en A5 real",
+    "archivo_salida": "descargas/MV403.png",
+    "referencias_locales": [
+      "referencias/mv_wakanda_antiguo.png",
+      "referencias/mv_asgard_stark.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_wakanda_antiguo.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_asgard_stark.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV403` — Perimetral Wakanda v4 corregido en A5 real) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_wakanda_antiguo.png`, `referencias/mv_asgard_stark.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR MV403:\nRepairing `referencias/mv_wakanda_antiguo.png` into strict tall A5 ratio with a much larger white center:\nTop band (STRICTLY <=11% height — much smaller and higher than old version!): compact sculpted EMPTY Black Panther ceremonial mask flanked by low slender acacia canopies.\nUltra-narrow side strips (<=8% each): woven textile & vibranium filigree.\nBottom panorama (<=15%): miniature Birnin Zana skyline with curved skyscrapers, round halls, waterfalls, and tropical foliage fading cleanly upward.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV405",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 42,
+    "saga": "MV",
+    "grupo": "Arco 4 · Vengadores y Espacio",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · Azoteas de Nueva York y telarañas al atardecer",
+    "archivo_salida": "descargas/MV405.png",
+    "referencias_locales": [
+      "referencias/mv_nueva_york.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_nueva_york.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV405` — Colorear · Azoteas de Nueva York y telarañas al atardecer) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_nueva_york.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR MV405:\nFull-page continuous adult coloring scene (clean open white shapes, fine crisp black lines): elevated Manhattan rooftop view with water tower, brick chimneys, fire escapes, sweeping geometric spider-webs anchored between ornate cornices, and the wide Brooklyn Bridge and skyline stretching across calm river water under open clouds. No people or signs.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV503",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 43,
+    "saga": "MV",
+    "grupo": "Arco 5 · Cierre Endgame",
+    "nivel": "N3",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Perimetral Torre Vengadores, Bifrost y Telar Temporal",
+    "archivo_salida": "descargas/MV503.png",
+    "referencias_locales": [
+      "referencias/mv_asgard_stark.png",
+      "referencias/mv_tva.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_asgard_stark.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_tva.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV503` — Perimetral Torre Vengadores, Bifrost y Telar Temporal) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_asgard_stark.png`, `referencias/mv_tva.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR MV503:\nTop band (<=10%): faint glowing cosmic portal rings and delicate starlight arcs.\nNarrow side margins (<=9% each): sleek metallic architectural struts merging subtly with Asgardian carved spires.\nBottom panorama (<=15%): calm lakeside cabin porch overlooking mirror-still water beside a distant futuristic skyline silhouette and folded shield + helmet resting quietly on a stone.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV505",
+    "tanda": "T4_MARVEL",
+    "orden_ejecucion": 44,
+    "saga": "MV",
+    "grupo": "Arco 5 · Cierre Endgame",
+    "nivel": "N4",
+    "prioridad": "⭐ IMPRESCINDIBLE HOY",
+    "estado": "pendiente",
+    "titulo": "Colorear · Telar Temporal y cúpula de la TVA (panorámica vertical)",
+    "archivo_salida": "descargas/MV505.png",
+    "referencias_locales": [
+      "referencias/mv_tva.png",
+      "referencias/mv_arbol_temporal.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_tva.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_arbol_temporal.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV505` — Colorear · Telar Temporal y cúpula de la TVA (panorámica vertical)) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_tva.png`, `referencias/mv_arbol_temporal.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR MV505:\nFull-page continuous adult coloring scene (clean open white shapes, crisp fine lines): towering retrofuturist circular rings of the Temporal Loom rising upward from a curved observation deck with sleek 1960s analog consoles (blank dials, zero text/numbers), flowing bundles of luminous timeline strands fanning gracefully overhead beneath glass skylight arches.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "CR105",
+    "tanda": "T5_CREPUSCULO",
+    "orden_ejecucion": 45,
+    "saga": "CR",
+    "grupo": "Película 1 · Crepúsculo",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · Bella y Edward en el prado de flores silvestres",
+    "archivo_salida": "descargas/CR105.png",
+    "referencias_locales": [
+      "referencias/cr_prado_personajes.png",
+      "referencias/cr_portada.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_prado_personajes.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_portada.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`CR105` — Colorear · Bella y Edward en el prado de flores silvestres) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (CR_STYLE_LOCK): Mature romantic-gothic Pacific Northwest fine black-ink botanical engraving on PURE SOLID WHITE (#FFFFFF), matching `referencias/cr_portada.png`, `cr_prado_personajes.png`, and `cr_volterra_perimetral.png`. CHARACTER LOCKS: exact consistent look of BELLA_CANON (long wavy dark hair, modern jacket), EDWARD_CANON (swept short hair, long modern coat), JACOB_CANON (short dark hair, plain t-shirt), and realistic forest wolves from `referencias/cr_portada.png`.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/cr_prado_personajes.png`, `referencias/cr_portada.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR CR105:\nFull-page continuous adult coloring scene (clean open white shapes, fine crisp black lines): BELLA_CANON and EDWARD_CANON sitting peacefully together among rich wildflowers, lupines, and soft grass in the sunlit forest meadow, tall Pacific Northwest cedars framing the edges and misty mountain peaks under open clouds.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "CR205",
+    "tanda": "T5_CREPUSCULO",
+    "orden_ejecucion": 46,
+    "saga": "CR",
+    "grupo": "Película 2 · Luna nueva",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · Plaza y torre del reloj de Volterra",
+    "archivo_salida": "descargas/CR205.png",
+    "referencias_locales": [
+      "referencias/cr_volterra_perimetral.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_volterra_perimetral.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`CR205` — Colorear · Plaza y torre del reloj de Volterra) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (CR_STYLE_LOCK): Mature romantic-gothic Pacific Northwest fine black-ink botanical engraving on PURE SOLID WHITE (#FFFFFF), matching `referencias/cr_portada.png`, `cr_prado_personajes.png`, and `cr_volterra_perimetral.png`. CHARACTER LOCKS: exact consistent look of BELLA_CANON (long wavy dark hair, modern jacket), EDWARD_CANON (swept short hair, long modern coat), JACOB_CANON (short dark hair, plain t-shirt), and realistic forest wolves from `referencias/cr_portada.png`.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/cr_volterra_perimetral.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR CR205:\nFull-page continuous adult coloring scene (clean open white shapes, crisp fine lines): dramatic sunlit medieval Italian square of Volterra with sculpted arches, cobblestone fountain, cypress trees, carved stone balconies, and the tall clocktower (blank dial, zero digits/hands) rising against open wispy clouds.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "CR305",
+    "tanda": "T5_CREPUSCULO",
+    "orden_ejecucion": 47,
+    "saga": "CR",
+    "grupo": "Película 3 · Eclipse",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · La manada de lobos en First Beach bajo la niebla",
+    "archivo_salida": "descargas/CR305.png",
+    "referencias_locales": [
+      "referencias/cr_portada.png",
+      "referencias/cr_luna_franja.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_luna_franja.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`CR305` — Colorear · La manada de lobos en First Beach bajo la niebla) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (CR_STYLE_LOCK): Mature romantic-gothic Pacific Northwest fine black-ink botanical engraving on PURE SOLID WHITE (#FFFFFF), matching `referencias/cr_portada.png`, `cr_prado_personajes.png`, and `cr_volterra_perimetral.png`. CHARACTER LOCKS: exact consistent look of BELLA_CANON (long wavy dark hair, modern jacket), EDWARD_CANON (swept short hair, long modern coat), JACOB_CANON (short dark hair, plain t-shirt), and realistic forest wolves from `referencias/cr_portada.png`.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/cr_portada.png`, `referencias/cr_luna_franja.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR CR305:\nFull-page continuous adult coloring scene (clean open white shapes, crisp fine lines): two realistic Pacific Northwest wolves (LOBO_CANON) standing calmly on rocky driftwood cliffs above crashing foamy ocean waves and iconic distant La Push sea stacks, framed by cedars and coastal ferns under crescent moon.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "CR405",
+    "tanda": "T5_CREPUSCULO",
+    "orden_ejecucion": 48,
+    "saga": "CR",
+    "grupo": "Película 4 · Amanecer P1",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · Altar de glicinas blancas de la boda en el bosque",
+    "archivo_salida": "descargas/CR405.png",
+    "referencias_locales": [
+      "referencias/cr_portada.png",
+      "referencias/cr_prado_personajes.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_prado_personajes.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`CR405` — Colorear · Altar de glicinas blancas de la boda en el bosque) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (CR_STYLE_LOCK): Mature romantic-gothic Pacific Northwest fine black-ink botanical engraving on PURE SOLID WHITE (#FFFFFF), matching `referencias/cr_portada.png`, `cr_prado_personajes.png`, and `cr_volterra_perimetral.png`. CHARACTER LOCKS: exact consistent look of BELLA_CANON (long wavy dark hair, modern jacket), EDWARD_CANON (swept short hair, long modern coat), JACOB_CANON (short dark hair, plain t-shirt), and realistic forest wolves from `referencias/cr_portada.png`.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/cr_portada.png`, `referencias/cr_prado_personajes.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR CR405:\nFull-page continuous adult coloring scene (clean open white shapes, crisp fine lines): enchanted woodland wedding clearing draped with abundant cascading white wisteria blossoms, hanging glass lanterns, curved wooden seating benches along a petal-strewn aisle, and towering forest cedars framing the open bright sky.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "CR505",
+    "tanda": "T5_CREPUSCULO",
+    "orden_ejecucion": 49,
+    "saga": "CR",
+    "grupo": "Película 5 · Amanecer P2",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · La casa Cullen entre cedros y río de montaña",
+    "archivo_salida": "descargas/CR505.png",
+    "referencias_locales": [
+      "referencias/cr_portada.png",
+      "referencias/cr_prado_personajes.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_prado_personajes.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`CR505` — Colorear · La casa Cullen entre cedros y río de montaña) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (CR_STYLE_LOCK): Mature romantic-gothic Pacific Northwest fine black-ink botanical engraving on PURE SOLID WHITE (#FFFFFF), matching `referencias/cr_portada.png`, `cr_prado_personajes.png`, and `cr_volterra_perimetral.png`. CHARACTER LOCKS: exact consistent look of BELLA_CANON (long wavy dark hair, modern jacket), EDWARD_CANON (swept short hair, long modern coat), JACOB_CANON (short dark hair, plain t-shirt), and realistic forest wolves from `referencias/cr_portada.png`.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/cr_portada.png`, `referencias/cr_prado_personajes.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR CR505:\nFull-page continuous adult coloring scene (clean open white shapes, crisp fine lines): the sleek modern glass-and-timber Cullen house nestled gracefully among towering evergreen cedars, wide mossy boulders, delicate ferns, and a peaceful winding mountain stream under softly drifted clouds.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "CR901",
+    "tanda": "T5_CREPUSCULO",
+    "orden_ejecucion": 50,
+    "saga": "CR",
+    "grupo": "Solapas de cubierta",
+    "nivel": "N5",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Solapa delantera · Símbolos de Crepúsculo y Luna nueva",
+    "archivo_salida": "descargas/CR901.png",
+    "referencias_locales": [
+      "referencias/cr_portada.png",
+      "referencias/cr_manzana_asimetrico.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_manzana_asimetrico.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`CR901` — Solapa delantera · Símbolos de Crepúsculo y Luna nueva) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (CR_STYLE_LOCK): Mature romantic-gothic Pacific Northwest fine black-ink botanical engraving on PURE SOLID WHITE (#FFFFFF), matching `referencias/cr_portada.png`, `cr_prado_personajes.png`, and `cr_volterra_perimetral.png`. CHARACTER LOCKS: exact consistent look of BELLA_CANON (long wavy dark hair, modern jacket), EDWARD_CANON (swept short hair, long modern coat), JACOB_CANON (short dark hair, plain t-shirt), and realistic forest wolves from `referencias/cr_portada.png`.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/cr_portada.png`, `referencias/cr_manzana_asimetrico.png`.\n\nLAYOUT — SLENDER VERTICAL BOOK FLAP ILLUSTRATION:\n- Vertical narrow editorial panel (centered with generous pure white outer margins, no rectangular outer border line).\n- Arrange 4 iconic story milestones/objects flowing organically from TOP to BOTTOM in chronological order, connected lightly by delicate botanical/atmospheric wisps.\n- Keep clean open spacing between the 4 milestones so each reads clearly at a glance when folded.\n\nSPECIFIC MOTIF FOR CR901:\nFour vertical milestones flowing top to bottom:\n1) Apple with ribbon and leaves.\n2) Vintage pickup truck silhouette under raindrops.\n3) Realistic howling wolf with crescent moon.\n4) Volterra stone tower arch.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "CR902",
+    "tanda": "T5_CREPUSCULO",
+    "orden_ejecucion": 51,
+    "saga": "CR",
+    "grupo": "Solapas de cubierta",
+    "nivel": "N5",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Solapa trasera · Símbolos de Eclipse y Amanecer",
+    "archivo_salida": "descargas/CR902.png",
+    "referencias_locales": [
+      "referencias/cr_volterra_perimetral.png",
+      "referencias/cr_prado_personajes.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_volterra_perimetral.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_prado_personajes.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`CR902` — Solapa trasera · Símbolos de Eclipse y Amanecer) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (CR_STYLE_LOCK): Mature romantic-gothic Pacific Northwest fine black-ink botanical engraving on PURE SOLID WHITE (#FFFFFF), matching `referencias/cr_portada.png`, `cr_prado_personajes.png`, and `cr_volterra_perimetral.png`. CHARACTER LOCKS: exact consistent look of BELLA_CANON (long wavy dark hair, modern jacket), EDWARD_CANON (swept short hair, long modern coat), JACOB_CANON (short dark hair, plain t-shirt), and realistic forest wolves from `referencias/cr_portada.png`.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/cr_volterra_perimetral.png`, `referencias/cr_prado_personajes.png`.\n\nLAYOUT — SLENDER VERTICAL BOOK FLAP ILLUSTRATION:\n- Vertical narrow editorial panel (centered with generous pure white outer margins, no rectangular outer border line).\n- Arrange 4 iconic story milestones/objects flowing organically from TOP to BOTTOM in chronological order, connected lightly by delicate botanical/atmospheric wisps.\n- Keep clean open spacing between the 4 milestones so each reads clearly at a glance when folded.\n\nSPECIFIC MOTIF FOR CR902:\nFour vertical milestones flowing top to bottom:\n1) First Beach sea stacks and shell.\n2) White wisteria cascade and intertwined wedding bands.\n3) White chess queen and dark pawn with ribbon.\n4) Wildflower meadow horizon.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "DR101",
+    "tanda": "T6_DRAGONES",
+    "orden_ejecucion": 52,
+    "saga": "DR",
+    "grupo": "Edición V7 sin borde · Berk",
+    "nivel": "N1",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Franja siluetas de Desdentao y Furia Luminosa en vuelo",
+    "archivo_salida": "descargas/DR101.png",
+    "referencias_locales": [
+      "referencias/dr_romantico.png",
+      "hechos/HP301.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_romantico.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP301.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`DR101` — Franja siluetas de Desdentao y Furia Luminosa en vuelo) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (DR_STYLE_LOCK): Expressive hand-drawn black pen ink with light crosshatching and open white coloring-friendly shapes on PURE SOLID WHITE (#FFFFFF), matching `referencias/dr_romantico.png` and `referencias/dr_colorear_ref.png`. CHARACTER LOCKS: exact consistent proportions, large expressive eyes, head fins, and tail prosthetic of DESDENTAO_CANON (Toothless) and smooth open shapes of FURIA_LUMINOSA_CANON (Light Fury). IMPORTANT: NO outer black rectangular border line (unlike the old v6 edition).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/dr_romantico.png`, `hechos/HP301.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR DR101:\nTop vignette (<=6% height): tiny elegant soaring silhouettes of DESDENTAO_CANON and FURIA_LUMINOSA_CANON curving toward each other between thin cloud wisps.\nBottom vignette (<=7% height): tiny Viking wooden longship on calm ripples beside distant rocky island stacks.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "DR102",
+    "tanda": "T6_DRAGONES",
+    "orden_ejecucion": 53,
+    "saga": "DR",
+    "grupo": "Edición V7 sin borde · Berk",
+    "nivel": "N2",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Asimétrico cuaderno de exploración, brújula y escudo vikingo",
+    "archivo_salida": "descargas/DR102.png",
+    "referencias_locales": [
+      "referencias/dr_romantico.png",
+      "hechos/HP102.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_romantico.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/hechos/HP102.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`DR102` — Asimétrico cuaderno de exploración, brújula y escudo vikingo) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (DR_STYLE_LOCK): Expressive hand-drawn black pen ink with light crosshatching and open white coloring-friendly shapes on PURE SOLID WHITE (#FFFFFF), matching `referencias/dr_romantico.png` and `referencias/dr_colorear_ref.png`. CHARACTER LOCKS: exact consistent proportions, large expressive eyes, head fins, and tail prosthetic of DESDENTAO_CANON (Toothless) and smooth open shapes of FURIA_LUMINOSA_CANON (Light Fury). IMPORTANT: NO outer black rectangular border line (unlike the old v6 edition).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/dr_romantico.png`, `hechos/HP102.png`.\n\nLAYOUT — ASYMMETRIC LIGHT PERIMETER (DO NOT MAKE IT MIRROR-SYMMETRICAL):\n- Place the main focal vignette in the BOTTOM-LEFT corner (strictly within lowest 14% of height and left 34% of width).\n- Place a smaller complementary detail in the TOP-RIGHT corner (strictly within top 10% of height and right 28% of width).\n- Link lightly with ultra-thin organic filigree confined STRICTLY to the outermost 7% right edge (optional tiny subtle sprig in top-left corner only).\n- The ENTIRE central rectangle x=10%..90%, y=10%..87% MUST remain 100% PURE SOLID WHITE EMPTY. Nothing protrudes into it.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR DR102:\nBottom-left focal vignette: open leather exploration journal (blank pages, zero text), ornate compass, and feathered quill beside a round wooden Viking shield.\nTop-right complementary detail: tiny playful hanging tail outline of DESDENTAO_CANON and thin coastal pine sprig down the outer right 7% edge.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "DR203",
+    "tanda": "T6_DRAGONES",
+    "orden_ejecucion": 54,
+    "saga": "DR",
+    "grupo": "Edición V7 sin borde · Dragones 2",
+    "nivel": "N3",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Perimetral santuario glaciar y archipiélago del norte",
+    "archivo_salida": "descargas/DR203.png",
+    "referencias_locales": [
+      "referencias/dr_romantico.png",
+      "referencias/dr_colorear_ref.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_romantico.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_colorear_ref.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`DR203` — Perimetral santuario glaciar y archipiélago del norte) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (DR_STYLE_LOCK): Expressive hand-drawn black pen ink with light crosshatching and open white coloring-friendly shapes on PURE SOLID WHITE (#FFFFFF), matching `referencias/dr_romantico.png` and `referencias/dr_colorear_ref.png`. CHARACTER LOCKS: exact consistent proportions, large expressive eyes, head fins, and tail prosthetic of DESDENTAO_CANON (Toothless) and smooth open shapes of FURIA_LUMINOSA_CANON (Light Fury). IMPORTANT: NO outer black rectangular border line (unlike the old v6 edition).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/dr_romantico.png`, `referencias/dr_colorear_ref.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR DR203:\nTop band (<=10%): sleek crystalline ice arches and distant circling tiny dragons.\nNarrow side margins (<=9% each): rugged sea cliffs with pine roots and northern wildflowers.\nBottom panorama (<=15%): gentle Nordic harbor and soaring islands with DESDENTAO_CANON and FURIA_LUMINOSA_CANON resting side by side on a grassy rock ledge.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "DR303",
+    "tanda": "T6_DRAGONES",
+    "orden_ejecucion": 55,
+    "saga": "DR",
+    "grupo": "Edición V7 sin borde · Mundo Oculto",
+    "nivel": "N3",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Perimetral cascada abisal del Mundo Oculto",
+    "archivo_salida": "descargas/DR303.png",
+    "referencias_locales": [
+      "referencias/dr_romantico.png",
+      "referencias/dr_colorear_ref.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_romantico.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_colorear_ref.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`DR303` — Perimetral cascada abisal del Mundo Oculto) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (DR_STYLE_LOCK): Expressive hand-drawn black pen ink with light crosshatching and open white coloring-friendly shapes on PURE SOLID WHITE (#FFFFFF), matching `referencias/dr_romantico.png` and `referencias/dr_colorear_ref.png`. CHARACTER LOCKS: exact consistent proportions, large expressive eyes, head fins, and tail prosthetic of DESDENTAO_CANON (Toothless) and smooth open shapes of FURIA_LUMINOSA_CANON (Light Fury). IMPORTANT: NO outer black rectangular border line (unlike the old v6 edition).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/dr_romantico.png`, `referencias/dr_colorear_ref.png`.\n\nLAYOUT — RICH ASYMMETRIC PERIMETER WITH LARGE GUARANTEED WHITE CENTER:\n- Top band (strictly top 10% of height): delicate sky or architectural framing fading cleanly into white.\n- Narrow side strips (strictly outermost 9% left and 9% right): slim vertical framing motifs (stone pillars, hedges, trees, cables, architecture).\n- Bottom narrative strip (strictly lowest 15% of height): ONE continuous miniature panoramic vignette fading cleanly upward into pure white.\n- The ENTIRE central working rectangle x=11%..89%, y=11%..83% MUST be 100% PURE SOLID WHITE EMPTY with ZERO mist, ZERO shading, ZERO dangling objects.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR DR303:\nTop band (<=10%): curved basalt cavern rim descending into feathery line-art waterfall curtains at the outer corners.\nNarrow side margins (<=9% each): bioluminescent-styled open botanical coral-like crystal spires and ferns.\nBottom panorama (<=15%): shimmering cavern cove with both dragons perched affectionately on a crystal ledge looking across still water.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "DR305",
+    "tanda": "T6_DRAGONES",
+    "orden_ejecucion": 56,
+    "saga": "DR",
+    "grupo": "Edición V7 sin borde · Mundo Oculto",
+    "nivel": "N4",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Colorear · Desdentao y Furia Luminosa en el Mundo Oculto",
+    "archivo_salida": "descargas/DR305.png",
+    "referencias_locales": [
+      "referencias/dr_romantico.png",
+      "referencias/dr_colorear_ref.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_romantico.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_colorear_ref.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`DR305` — Colorear · Desdentao y Furia Luminosa en el Mundo Oculto) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (DR_STYLE_LOCK): Expressive hand-drawn black pen ink with light crosshatching and open white coloring-friendly shapes on PURE SOLID WHITE (#FFFFFF), matching `referencias/dr_romantico.png` and `referencias/dr_colorear_ref.png`. CHARACTER LOCKS: exact consistent proportions, large expressive eyes, head fins, and tail prosthetic of DESDENTAO_CANON (Toothless) and smooth open shapes of FURIA_LUMINOSA_CANON (Light Fury). IMPORTANT: NO outer black rectangular border line (unlike the old v6 edition).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/dr_romantico.png`, `referencias/dr_colorear_ref.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR DR305:\nFull-page continuous adult coloring scene (open white shapes, crisp black lines, NO black outer border): DESDENTAO_CANON and FURIA_LUMINOSA_CANON perched lovingly together on a crystal cliff ledge overlooking the vast waterfall caldera of the Hidden World, surrounded by soaring delicate ferns, glowing crystal formations, and distant flying dragon silhouettes under open sky.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "DR901",
+    "tanda": "T6_DRAGONES",
+    "orden_ejecucion": 57,
+    "saga": "DR",
+    "grupo": "Solapas de cubierta",
+    "nivel": "N5",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Solapa delantera · El viaje desde Berk",
+    "archivo_salida": "descargas/DR901.png",
+    "referencias_locales": [
+      "referencias/dr_romantico.png",
+      "referencias/dr_colorear_ref.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_romantico.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_colorear_ref.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`DR901` — Solapa delantera · El viaje desde Berk) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (DR_STYLE_LOCK): Expressive hand-drawn black pen ink with light crosshatching and open white coloring-friendly shapes on PURE SOLID WHITE (#FFFFFF), matching `referencias/dr_romantico.png` and `referencias/dr_colorear_ref.png`. CHARACTER LOCKS: exact consistent proportions, large expressive eyes, head fins, and tail prosthetic of DESDENTAO_CANON (Toothless) and smooth open shapes of FURIA_LUMINOSA_CANON (Light Fury). IMPORTANT: NO outer black rectangular border line (unlike the old v6 edition).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/dr_romantico.png`, `referencias/dr_colorear_ref.png`.\n\nLAYOUT — SLENDER VERTICAL BOOK FLAP ILLUSTRATION:\n- Vertical narrow editorial panel (centered with generous pure white outer margins, no rectangular outer border line).\n- Arrange 4 iconic story milestones/objects flowing organically from TOP to BOTTOM in chronological order, connected lightly by delicate botanical/atmospheric wisps.\n- Keep clean open spacing between the 4 milestones so each reads clearly at a glance when folded.\n\nSPECIFIC MOTIF FOR DR901:\nFour vertical milestones flowing top to bottom:\n1) Tail prosthetic and leather saddle strap.\n2) Open explorer compass and map scroll (blank).\n3) Wooden Viking longship on gentle waves.\n4) Watchtower island cliff.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "DR902",
+    "tanda": "T6_DRAGONES",
+    "orden_ejecucion": 58,
+    "saga": "DR",
+    "grupo": "Solapas de cubierta",
+    "nivel": "N5",
+    "prioridad": "➕ EXTRA",
+    "estado": "pendiente",
+    "titulo": "Solapa trasera · Hacia el Mundo Oculto",
+    "archivo_salida": "descargas/DR902.png",
+    "referencias_locales": [
+      "referencias/dr_romantico.png",
+      "referencias/dr_colorear_ref.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_romantico.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_colorear_ref.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`DR902` — Solapa trasera · Hacia el Mundo Oculto) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (DR_STYLE_LOCK): Expressive hand-drawn black pen ink with light crosshatching and open white coloring-friendly shapes on PURE SOLID WHITE (#FFFFFF), matching `referencias/dr_romantico.png` and `referencias/dr_colorear_ref.png`. CHARACTER LOCKS: exact consistent proportions, large expressive eyes, head fins, and tail prosthetic of DESDENTAO_CANON (Toothless) and smooth open shapes of FURIA_LUMINOSA_CANON (Light Fury). IMPORTANT: NO outer black rectangular border line (unlike the old v6 edition).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/dr_romantico.png`, `referencias/dr_colorear_ref.png`.\n\nLAYOUT — SLENDER VERTICAL BOOK FLAP ILLUSTRATION:\n- Vertical narrow editorial panel (centered with generous pure white outer margins, no rectangular outer border line).\n- Arrange 4 iconic story milestones/objects flowing organically from TOP to BOTTOM in chronological order, connected lightly by delicate botanical/atmospheric wisps.\n- Keep clean open spacing between the 4 milestones so each reads clearly at a glance when folded.\n\nSPECIFIC MOTIF FOR DR902:\nFour vertical milestones flowing top to bottom:\n1) Pair of intertwined dragon wings silhouette.\n2) Wildflowers and offering fish sketch.\n3) Crystal cavern arch.\n4) Twin small silhouettes flying toward the horizon.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP102",
+    "tanda": "T0_YA_HECHOS",
+    "orden_ejecucion": null,
+    "saga": "HP",
+    "grupo": "P1 · La Piedra Filosofal",
+    "nivel": "N2",
+    "prioridad": "✅ YA HECHO",
+    "estado": "hecho",
+    "titulo": "Asimétrico cartas selladas, gafas, llave alada y Snitch",
+    "archivo_salida": "hechos/HP102.png",
+    "referencias_locales": [
+      "referencias/hp_portada.png",
+      "referencias/cr_manzana_asimetrico.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_manzana_asimetrico.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP102` — Asimétrico cartas selladas, gafas, llave alada y Snitch) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_portada.png`, `referencias/cr_manzana_asimetrico.png`.\n\nLAYOUT — ASYMMETRIC LIGHT PERIMETER (DO NOT MAKE IT MIRROR-SYMMETRICAL):\n- Place the main focal vignette in the BOTTOM-LEFT corner (strictly within lowest 14% of height and left 34% of width).\n- Place a smaller complementary detail in the TOP-RIGHT corner (strictly within top 10% of height and right 28% of width).\n- Link lightly with ultra-thin organic filigree confined STRICTLY to the outermost 7% right edge (optional tiny subtle sprig in top-left corner only).\n- The ENTIRE central rectangle x=10%..90%, y=10%..87% MUST remain 100% PURE SOLID WHITE EMPTY. Nothing protrudes into it.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP102:\nBottom-left focal vignette: neat stack of blank wax-sealed Hogwarts envelopes, round spectacles, and one ornate winged key.\nTop-right complementary detail: small Golden Snitch and owl feather linked by an airy thin vine down the outer right 7% margin. Tiny holly sprig at top-left.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP301",
+    "tanda": "T0_YA_HECHOS",
+    "orden_ejecucion": null,
+    "saga": "HP",
+    "grupo": "P3 · El Prisionero de Azkaban",
+    "nivel": "N1",
+    "prioridad": "✅ YA HECHO",
+    "estado": "hecho",
+    "titulo": "Franja Giratiempo, huellas del Mapa y pluma de hipogrifo",
+    "archivo_salida": "hechos/HP301.png",
+    "referencias_locales": [
+      "referencias/hp_bosque.png",
+      "referencias/cr_luna_franja.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_bosque.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/cr_luna_franja.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP301` — Franja Giratiempo, huellas del Mapa y pluma de hipogrifo) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_bosque.png`, `referencias/cr_luna_franja.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR HP301:\nTop: delicate Time-Turner with slender twigs and stars. Bottom: hippogriff feather flanked by subtle Marauder's Map footprints.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "HP305",
+    "tanda": "T0_YA_HECHOS",
+    "orden_ejecucion": null,
+    "saga": "HP",
+    "grupo": "P3 · El Prisionero de Azkaban",
+    "nivel": "N4",
+    "prioridad": "✅ YA HECHO",
+    "estado": "hecho",
+    "titulo": "Colorear · El ciervo Patronus en el Lago Negro",
+    "archivo_salida": "hechos/HP305.png",
+    "referencias_locales": [
+      "referencias/hp_portada.png",
+      "referencias/dr_colorear_ref.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/hp_portada.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/dr_colorear_ref.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`HP305` — Colorear · El ciervo Patronus en el Lago Negro) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (HP_STYLE_LOCK): Classic British luxury illustrated-edition fine graphite/black-ink engraving on PURE SOLID WHITE (#FFFFFF), delicate selective crosshatching, crisp adult aesthetic matching `referencias/hp_portada.png`, `hechos/HP102.png`, `hechos/HP301.png`, and `hechos/HP305.png`. Strictly monochrome black-and-white (NO color, NO sepia, NO beige tint, NO paper grain, NO watercolor, NO cartoon outlines). Keep Hogwarts architecture and magical artifacts faithful to `referencias/hp_principales_01.png`, `hp_principales_02.png`, `hp_objetos_03.png`, `hp_objetos_04.png`, and `hp_objetos_05.png`. Avoid realistic actor portraits; tell the story through exact architecture, iconic artifacts, and realistic elegant magical creatures.\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/hp_portada.png`, `referencias/dr_colorear_ref.png`.\n\nLAYOUT — FULL-PAGE ADULT COLORING ILLUSTRATION (NO BLANK PUZZLE BOX):\n- Continuous balanced vertical scene filling the page harmoniously.\n- Clean crisp fine black ink contours with GENEROUS OPEN WHITE SHAPES designed specifically for coloring with colored pencils or fine markers.\n- DO NOT use solid black ink fills, heavy dark crosshatching, or dark gray washes that ruin coloring.\n- Leave a clean 5% pure white outer margin on all four outer edges with NO rectangular outer border box drawn.\n\nSPECIFIC MOTIF FOR HP305:\nProud stag Patronus with concentric ripples on the Black Lake shore framed by pines and ferns, Hogwarts castle across the water under crescent moon.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  },
+  {
+    "id": "MV101",
+    "tanda": "T0_YA_HECHOS",
+    "orden_ejecucion": null,
+    "saga": "MV",
+    "grupo": "Arco 1 · Loki y TVA",
+    "nivel": "N1",
+    "prioridad": "✅ YA HECHO",
+    "estado": "hecho",
+    "titulo": "Franja casco de Loki, TemPad y reloj analógico TVA",
+    "archivo_salida": "hechos/MV101.png",
+    "referencias_locales": [
+      "referencias/mv_tva.png",
+      "referencias/mv_arbol_temporal.png"
+    ],
+    "referencias_raw_url": [
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_tva.png",
+      "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/referencias/mv_arbol_temporal.png"
+    ],
+    "prompt_instantaneo": "Create ONE finished portrait printable illustration (`MV101` — Franja casco de Loki, TemPad y reloj analógico TVA) in exact A5 proportion (148:210; generate vertical 2:3), pure black ink / graphite on PURE SOLID WHITE (#FFFFFF).\n\nSTYLE LOCK (MV_STYLE_LOCK): Adult European graphic-novel / editorial comic bookplate ink engraving on PURE SOLID WHITE (#FFFFFF), refined varied pen line weights, selective crosshatching, mature proportions matching `referencias/mv_tva.png`, `mv_arbol_temporal.png`, `mv_asgard_stark.png`, `mv_sakaar.png`, `mv_nueva_york.png`, and `hechos/MV101.png`. Strictly monochrome (NO color, NO gray paper background, NO comic panel boxes, NO movie-poster gloss, NO chunky cartoon style). CHARACTER LOCKS: HULK_CANON = mature realistic adult anatomy (never cartoonish), short tousled dark hair, calm restrained expression, Sakaar gladiator helmet matching `referencias/mv_sakaar.png`. LOKI_CANON = classic tall two-horned helmet exact match to `referencias/mv_arbol_temporal.png` and `hechos/MV101.png`. DOCTOR_STRANGE_CANON = modern sorcerer aesthetic (never medieval elf/wizard robes).\n\nVISUAL REFERENCES TO INSPECT AND MATCH FIRST: `referencias/mv_tva.png`, `referencias/mv_arbol_temporal.png`.\n\nLAYOUT — STRICT MINIMALIST TOP & BOTTOM HORIZONTAL STRIPS ONLY:\n- Draw ONLY two small horizontal engraved vignettes: one centered strictly inside the TOP 6% of height (max y=6%), and one centered strictly inside the BOTTOM 7% of height (y=93%..99%).\n- Leave the ENTIRE central region from y=8% to y=92% across 100% of the width 100% PURE SOLID WHITE EMPTY — ZERO side borders, ZERO corner vines, ZERO stray dots, ZERO mist.\n- Keep at least 3% clean white outer margin on all four edges.\n\nSPECIFIC MOTIF FOR MV101:\nTop: empty classic Loki horned helmet with delicate twisting timeline ribbons. Bottom: blank open TemPad beside blank analog TVA desk clock.\n\nSTRICTLY FORBIDDEN: NO straight black rectangular outer border, NO enclosing frame box, NO text, NO letters, NO numbers (not even on clocks, letters, tombstones, signs, spines, or screens), NO logos, NO signatures, NO watermarks, NO puzzle grids.\n\nONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+  }
+]

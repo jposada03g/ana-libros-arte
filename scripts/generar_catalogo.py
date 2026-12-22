@@ -879,7 +879,76 @@ def main():
 
     (ROOT / "catalogo.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    print(f"Generated {len(catalog)} orders successfully:")
+    # Build prioritized one-shot queue for Covy (instant/temporary chats: 1 image = 1 fresh chat)
+    raw_base = "https://raw.githubusercontent.com/jposada03g/ana-libros-arte/main/"
+    t1_ids = ["HP101", "HP103", "HP105", "HP104"]
+
+    def get_tanda(r: dict) -> str:
+        if r["estado"] == "hecho":
+            return "T0_YA_HECHOS"
+        if r["id"] in t1_ids:
+            return "T1_HP_P1_HOY"
+        if r["saga"] == "HP" and "IMPRESCINDIBLE" in r["prioridad"]:
+            return "T2_HP_P2_P8_IMPRESCINDIBLES"
+        if r["saga"] == "HP":
+            return "T3_HP_EXTRAS"
+        if r["saga"] == "MV":
+            return "T4_MARVEL"
+        if r["saga"] == "CR":
+            return "T5_CREPUSCULO"
+        return "T6_DRAGONES"
+
+    tanda_order = {
+        "T1_HP_P1_HOY": 1,
+        "T2_HP_P2_P8_IMPRESCINDIBLES": 2,
+        "T3_HP_EXTRAS": 3,
+        "T4_MARVEL": 4,
+        "T5_CREPUSCULO": 5,
+        "T6_DRAGONES": 6,
+        "T0_YA_HECHOS": 7,
+    }
+    by_id = {it["id"]: it for it in ORDERS}
+
+    enriched = []
+    for r in catalog:
+        tanda = get_tanda(r)
+        t1_pos = t1_ids.index(r["id"]) if r["id"] in t1_ids else 999
+        enriched.append((tanda_order[tanda], t1_pos, r["id"], tanda, r))
+    enriched.sort(key=lambda x: (x[0], x[1], x[2]))
+
+    covy_queue = []
+    exec_idx = 0
+    for _, _, _, tanda, r in enriched:
+        item = by_id[r["id"]]
+        base_prompt = build_prompt(item)
+        one_shot_prompt = (
+            f"{base_prompt}\n\n"
+            f"ONE-SHOT MODE: Generate ONLY the requested image directly without lengthy text explanations."
+        )
+        if r["estado"] == "pendiente":
+            exec_idx += 1
+            o_num = exec_idx
+        else:
+            o_num = None
+        covy_queue.append({
+            "id": r["id"],
+            "tanda": tanda,
+            "orden_ejecucion": o_num,
+            "saga": r["saga"],
+            "grupo": r["grupo"],
+            "nivel": r["nivel"],
+            "prioridad": r["prioridad"],
+            "estado": r["estado"],
+            "titulo": r["titulo"],
+            "archivo_salida": r["archivo_destino"],
+            "referencias_locales": r["referencias"],
+            "referencias_raw_url": [raw_base + ref for ref in r["referencias"]],
+            "prompt_instantaneo": one_shot_prompt,
+        })
+
+    (ROOT / "covy_cola.json").write_text(json.dumps(covy_queue, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    print(f"Generated {len(catalog)} orders and covy_cola.json ({exec_idx} pendientes, {len(covy_queue)-exec_idx} hechos):")
     for sc, rows in by_saga.items():
         print(f"  {sc}: {len(rows)} orders ({sum(1 for r in rows if r['estado']=='hecho')} hechas)")
 

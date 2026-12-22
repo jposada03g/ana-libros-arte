@@ -1,5 +1,7 @@
 # Ana — Catálogo de Órdenes de Arte en GitHub (`ana-libros-arte`)
 
+**Repositorio público:** https://github.com/jposada03g/ana-libros-arte
+
 Repositorio centralizado para generar **todas las ilustraciones y marcos** de los 4 libros de pasatiempos de regalo para Ana con **uniformidad absoluta de estilo, tamaños A5 reales y personajes consistentes**.
 
 ---
@@ -60,6 +62,8 @@ Cada vez que te diga "Haz <CODIGO>" (por ejemplo "Haz HP101" o "Haz HP101, HP103
 
 ## 4. Índices completos y documentos
 
+- [ORDEN_PARA_COVY.md](ORDEN_PARA_COVY.md) — Protocolo de despacho para **Covy** en chats instantáneos (1 imagen = 1 chat efímero)
+- [covy_cola.json](covy_cola.json) — Cola priorizada por tandas con URLs raw y `prompt_instantaneo` autocontenido para cada código
 - [BIBLIA_ESTILO_Y_UNIFORMIDAD.md](BIBLIA_ESTILO_Y_UNIFORMIDAD.md) — Reglas técnicas, geometría N1–N5 y *character locks* (Hulk, Loki, Bella/Edward/Jacob, Desdentao...)
 - [plan_libros/HARRY_POTTER_100PAG_PLAN.md](plan_libros/HARRY_POTTER_100PAG_PLAN.md) — Mapa cronológico de las 100 páginas de Harry Potter + detalle P1 + correcciones frente a V3
 - [ordenes/HARRY_POTTER_INDICE.md](ordenes/HARRY_POTTER_INDICE.md) — Todas las órdenes de Harry Potter (`33` fichas)

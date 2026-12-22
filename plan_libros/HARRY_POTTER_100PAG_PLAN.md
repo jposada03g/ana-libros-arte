@@ -66,4 +66,4 @@ Este es el plano definitivo para rehacer **Harry Potter** en **100 páginas A5 c
 - **Tanda 1 (para cerrar YA Película I · págs. 3–14):** pide en ChatGPT solo **3 imprescindibles + 1 extra**:
   `Haz HP101`, `Haz HP103`, `Haz HP105` *(y opcional `Haz HP104`)*.
   *(Con `HP102` ya hecho en `hechos/HP102.png` y `marco_lechuzas` + `expreso_viaducto` reutilizados.)*
-- **Tandas 2–4 (para cerrar las 100 págs. completas HOY):** pide el resto de imprescindibles `⭐` en `ordenes/HARRY_POTTER_INDICE.md` (17 imágenes nuevas en total + 3 ya hechas + 3 marcos reutilizados + 6 portadillas reutilizadas).
+- **Tandas 2–4 (para cerrar las 100 págs. completas HOY):** pide el resto de imprescindibles `⭐` en `ordenes/HARRY_POTTER_INDICE.md` (19 adicionales en `T2_HP_P2_P8_IMPRESCINDIBLES`, es decir, 22 ⭐ nuevas en total + 3 ya hechas + 3 marcos reutilizados + 6 portadillas reutilizadas).
